@@ -1,6 +1,6 @@
 {
- "geradoTs": 1798156547274,
- "geradoLabel": "24 de dezembro · 23h55",
+ "geradoTs": 1798174534078,
+ "geradoLabel": "25 de dezembro · 04h55",
  "intervaloHoras": 5,
  "publico": true,
  "ctaUrl": "https://tally.so/r/GxjVGp",
@@ -49,6 +49,685 @@
  "itens": [
   {
    "id": 0,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Christmas Eve flooding hits California’s Bay Area",
+   "resumo": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798172631000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Inundações na véspera de Natal atingem a área da baía da Califórnia",
+    "resumo": "Marés excepcionalmente altas inundaram as ruas da área da baía da Califórnia na véspera de Natal, gerando alertas de enchentes costeiras",
+    "diz": "«Marés excepcionalmente altas inundaram as ruas da área da baía da Califórnia na véspera de Natal, gerando alertas de enchentes costeiras.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Trinidad e Tobago rebaixa laços com Cuba à medida que aumentam as…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": 1,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+   "resumo": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1920%2C1440",
+   "ts": 1798172189000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Trinidad e Tobago rebaixa laços com Cuba à medida que aumentam as tensões nos EUA",
+    "resumo": "Cuba denuncia a decisão de Trinidad de degradar os laços, chamando-a de “submissão total” à política dos EUA.",
+    "diz": "«O presidente dos EUA, Donald Trump, recusou-se a descartar a mudança de regime em Cuba, chamando o país de “nação fracassada” enquanto falava aos repórteres em sua residência na Flórida.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«US President Donald Trump has declined to rule out regime change in Cuba, calling the country a “failed nation” while speaking to reporters at his Florida residence.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "id": 2,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "resumo": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&quality=80",
+   "ts": 1798171081000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Trump saúda cessar-fogo de Natal entre Rússia e Ucrânia",
+    "resumo": "O presidente dos EUA, Donald Trump, diz que conversou com o presidente ucraniano e o presidente russo, Vladimir Putin.",
+    "diz": "",
+    "leitura": []
+   },
+   "temas": [
+    "Geopolítica & comércio"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "Geopolítica virou variável de supply chain: tarifa, sanção e conflito redesenham rotas e custos — e criam janela para quem vende resiliência e eficiência. A pergunta é qual cadeia do seu cliente passa pelo ponto de tensão da manchete.",
+    "conexao": "Leia em par com «Papa reza pela “paz do Natal” enquanto a trégua entre Ucrânia e Rússia…» (BBC World), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Commodities",
+     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+     "onde": [
+      {
+       "nome": "Trading Economics",
+       "url": "https://tradingeconomics.com/commodities"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com"
+      }
+     ]
+    },
+    {
+     "tema": "Semicondutores",
+     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
+     "onde": [
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      },
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    6,
+    13,
+    51
+   ]
+  },
+  {
+   "id": 3,
+   "cat": "vendas",
+   "catLabel": "Vendas & Growth",
+   "fonte": "Yahoo Finance",
+   "titulo": "JFrog’s 60% Cloud Revenue Growth Adds a New Dimension to Jim Cramer’s Warning",
+   "resumo": "JFrog’s 60% Cloud Revenue Growth Adds a New Dimension to Jim Cramer’s Warning Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnZTUGJ0SkVXb0JnNVVfZEdBYU9Ld3dGTVVMS2xISkxvYU13UGdWdF9fNXd1UzRiQ2hBdW9FcFhGY1MxbFZPbGNWem11VWdfVGFaVHNIc0pNTThDTGRwQjF0eWlYS0Q4Mm04Sm5nMG5wZFB4UHVVdjZOdnB0WjQyX3NMSTU3YWd4b3lEZ0pkalBUY1FlRHlxYjV3?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798170360000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova dimensão ao alerta de Jim Cramer",
+    "resumo": "O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova dimensão ao alerta de Jim Cramer Yahoo Finance",
+    "diz": "",
+    "leitura": []
+   },
+   "temas": [
+    "Vendas & growth",
+    "Big techs"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
+    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "numeros": [
+     "60%"
+    ]
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Tecnologia comercial",
+     "efeito": "Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+     "onde": [
+      {
+       "nome": "HubSpot Sales",
+       "url": "https://blog.hubspot.com/sales"
+      },
+      {
+       "nome": "Salesforce Blog",
+       "url": "https://www.salesforce.com/blog/"
+      }
+     ]
+    },
+    {
+     "tema": "Consumo & juros",
+     "efeito": "Resultado de vendas forte sustenta a tese de consumo resiliente — e recalibra a régua de metas do próximo ciclo.",
+     "onde": [
+      {
+       "nome": "InfoMoney",
+       "url": "https://www.infomoney.com.br"
+      },
+      {
+       "nome": "CNC",
+       "url": "https://portaldocomercio.org.br"
+      }
+     ]
+    },
+    {
+     "tema": "Antitruste & regulação",
+     "efeito": "Decisões nos EUA e na UE podem abrir (ou fechar) espaço para players menores.",
+     "onde": [
+      {
+       "nome": "The Verge",
+       "url": "https://www.theverge.com/tech"
+      },
+      {
+       "nome": "Politico Tech",
+       "url": "https://www.politico.com/technology"
+      }
+     ]
+    },
+    {
+     "tema": "Capex de IA",
+     "efeito": "O investimento em data centers das big techs é o principal motor do ciclo atual de IA.",
+     "onde": [
+      {
+       "nome": "CNBC Tech",
+       "url": "https://www.cnbc.com/technology/"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    36,
+    66,
+    75
+   ]
+  },
+  {
+   "id": 4,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+   "resumo": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798170328.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798170328.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798170337000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Carros arrastados por inundações repentinas na República Democrática do Congo em meio a chuvas torrenciais mortais",
+    "resumo": "Pelo menos 115 pessoas morreram em inundações repentinas na capital da República Democrática do Congo, Kinshasa.",
+    "diz": "«Carros foram arrastados pelas enchentes na capital da República Democrática do Congo, Kinshasa, na quarta-feira, quando chuvas torrenciais provocaram inundações generalizadas.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Cars were swept away by floodwaters in DR Congo’s capital, Kinshasa, on Wednesday, as torrential rains triggered widespread flooding.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 5,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "resumo": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1920%2C1440",
+   "ts": 1798169493000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Inundações matam pelo menos 115 pessoas na capital da RD Congo, afectando 5.600 famílias",
+    "resumo": "A má drenagem agrava os riscos em Kinshasa, onde a rápida urbanização deixa os residentes vulneráveis ​​a inundações repentinas.",
+    "diz": "«Pelo menos 5.600 famílias foram afetadas na capital, Kinshasa, com 12 pessoas dadas como desaparecidas, segundo o relatório.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«At least 5,600 households have been affected in the capital, Kinshasa, with 12 people reported missing, according to the report.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 6,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "BBC World",
+   "titulo": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "resumo": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+   "ts": 1798168582000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Papa reza pela “paz do Natal” enquanto a trégua entre Ucrânia e Rússia se mantém",
+    "resumo": "Os comentários do pontífice ocorrem num momento em que um cessar-fogo de Natal de 48 horas entre a Rússia e a Ucrânia parece estar em grande parte em vigor.",
+    "diz": "«O Papa Leão XIV rezou pela “paz do Natal” em todo o mundo, enquanto conduzia uma missa na véspera de Natal no Vaticano.» — trecho de: BBC World",
+    "leitura": []
+   },
+   "temas": [
+    "Geopolítica & comércio"
+   ],
+   "digest": {
+    "diz": "«Pope Leo XIV has prayed for the \"peace of Christmas\" all over the world, as he led a Christmas Eve Mass in the Vatican.» — trecho de: BBC World",
+    "portras": "Cada movimento EUA–China reprecifica tecnologia, chips e commodities. Ler o tabuleiro é ler o custo futuro da sua cadeia — e a agenda de risco que vai dominar a mesa do seu cliente no próximo trimestre.",
+    "conexao": "Leia em par com «Trump saúda cessar-fogo de Natal entre Rússia e Ucrânia» (Al Jazeera), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+    "numeros": [
+     "20%"
+    ]
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Commodities",
+     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+     "onde": [
+      {
+       "nome": "Trading Economics",
+       "url": "https://tradingeconomics.com/commodities"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com"
+      }
+     ]
+    },
+    {
+     "tema": "Semicondutores",
+     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
+     "onde": [
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      },
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    2,
+    13,
+    51
+   ]
+  },
+  {
+   "id": 7,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "resumo": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg?resize=1920%2C1440",
+   "ts": 1798168061000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Eisenkot conversa com os principais democratas dos EUA e busca apoio “amplo” para Israel",
+    "resumo": "Eisenkot fala separadamente à liderança democrata e reitera o compromisso com o plano de 20 pontos de Trump para Gaza.",
+    "diz": "«Na sua chamada com Jeffries, o gabinete de Eisenkot disse que o líder israelita “enfatizou que pretende trabalhar para garantir um amplo apoio americano a Israel”.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«In his call with Jeffries, Eisenkot’s office said the Israeli leader “emphasized that he intends to work to ensure broad American support for Israel”.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 8,
+   "cat": "economia",
+   "catLabel": "Economia",
+   "fonte": "G1 Economia",
+   "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+   "resumo": "O Bolsa Família é o principal programa federal de transferência de renda do Brasil, destinado a combater a pobreza e a extrema pobreza. Atualmente, famílias com renda mensal de até R$ 218 por pessoa podem solicitar o benefício. Lyon Santos/MDS O Bolsa Família vai ter um novo…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+   "img": "https://s2-g1.glbimg.com/slUXaCe29RnKitWR4iBwZLFQqmk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/O/vMvQkUTEiHdVtLQa400w/imagem-destaque-g1-1-.png",
+   "imgAlt": "",
+   "ts": 1798167600000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Mercados"
+   ],
+   "digest": {
+    "diz": "«Os depósitos, que hoje se distribuem por dez dias úteis a cada mês, passam a ser feitos em quatro dias úteis seguidos a partir da terceira semana de cada mês .» — trecho de: G1 Economia",
+    "portras": "Bolsa é expectativa condensada: o preço de hoje é a aposta sobre o lucro de amanhã. Setor em alta indica onde haverá orçamento; setor em queda, onde haverá pressão por eficiência — são dois discursos de venda diferentes, escolha o certo.",
+    "conexao": "Leia em par com «Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e…» (G1 Mundo), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
+    "numeros": [
+     "R$ 218"
+    ]
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Juros",
+     "efeito": "Valuation de tech é o ativo mais sensível à curva de juros.",
+     "onde": [
+      {
+       "nome": "Investing",
+       "url": "https://br.investing.com"
+      },
+      {
+       "nome": "Status Invest",
+       "url": "https://statusinvest.com.br"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    12,
+    20,
+    82
+   ]
+  },
+  {
+   "id": 9,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+   "resumo": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798169917.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798169917.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798166220000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Multidões bloqueiam entradas da cidade em meio a ameaça de protesto na casa do legislador árabe",
+    "resumo": "Multidões bloquearam as entradas da cidade israelense de Taybeh depois que um protesto foi supostamente planejado em frente à casa de Ahmad Tibi.",
+    "diz": "«Um ativista israelense de direita atribuído à organização do protesto negou envolvimento.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«An Israeli right-wing activist attributed to organising the protest has denied involvement.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 10,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+   "resumo": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798165817.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798165817.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798165855000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "‘Você prendeu o Papai Noel’, diz homem fantasiado de Papai Noel após a prisão",
+    "resumo": "Um homem vestido de Papai Noel acabou na lista dos travessos depois de supostamente dirigir alcoolizado.",
+    "diz": "",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 11,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "BBC World",
+   "titulo": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "resumo": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "ts": 1798161675000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Tempestades na véspera de Natal trazem caos nos voos e alertas de enchentes para os EUA",
+    "resumo": "Juntamente com a interrupção das viagens, estavam em vigor alertas de inundações para áreas costeiras dos EUA e do Canadá, incluindo partes de Connecticut.",
+    "diz": "«Mais de 39.000 clientes em Connecticut estavam enfrentando interrupções, quase 29.000 no Maine e 12.000 no estado de Nova York.» — trecho de: BBC World",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«More than 39,000 customers in Connecticut were experiencing outages along with almost 29,000 in Maine and 12,000 in New York state.» — trecho de: BBC World",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Inundações na véspera de Natal atingem a área da baía da Califórnia» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 12,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "G1 Mundo",
+   "titulo": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+   "resumo": "Nova York atrai mais de oito milhões de visitantes na temporada de festas de fim de ano Nos Estados Unidos, mais de 8 milhões de pessoas visitaram ou vão visitar Nova York na temporada de festas de fim de ano. É um número recorde para a cidade. Os turistas vão até lá em peso…",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes.ghtml",
+   "img": "https://s2-g1.glbimg.com/8cQUroqkwhfQAW3KZF9GFO3n2EQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/y/zIMabER3S1JyBPf1kldg/natalny.png",
+   "imgAlt": "",
+   "ts": 1798158430000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Mercados"
+   ],
+   "digest": {
+    "diz": "«Nos Estados Unidos, mais de 8 milhões de pessoas visitaram ou vão visitar Nova York na temporada de festas de fim de ano.» — trecho de: G1 Mundo",
+    "portras": "Temporada de balanços é inteligência competitiva gratuita: as calls de resultados dos seus clientes — e dos concorrentes deles — revelam prioridades de investimento antes de qualquer RFP.",
+    "conexao": "Leia em par com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Juros",
+     "efeito": "Valuation de tech é o ativo mais sensível à curva de juros.",
+     "onde": [
+      {
+       "nome": "Investing",
+       "url": "https://br.investing.com"
+      },
+      {
+       "nome": "Status Invest",
+       "url": "https://statusinvest.com.br"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    8,
+    20,
+    82
+   ]
+  },
+  {
+   "id": 13,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "G1 Mundo",
+   "titulo": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+   "resumo": "Começa cessa-fogo entre Ucrânia e Rússia Começou a valer a trégua de Natal entre Rússia e Ucrânia. Os dois governos registraram violações do cessar-fogo, mas consideraram incidentes isolados. Horas antes da trégua de Natal, a Rússia lançou uma nova onda de ataques contra a…",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/russia-e-ucrania-iniciam-tregua-de-natal-apos-onda-de-ataques.ghtml",
+   "img": "https://s2-g1.glbimg.com/n-3jM0ceCZ3K6puNFSNbV-3xeso=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/B/MuvxIDTSiDfomK3t0N0A/kiev.png",
+   "imgAlt": "",
+   "ts": 1798158239000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Geopolítica & comércio"
+   ],
+   "digest": {
+    "diz": "«Horas antes da trégua de Natal, a Rússia lançou uma nova onda de ataques contra a Ucrânia.» — trecho de: G1 Mundo",
+    "portras": "Geopolítica virou variável de supply chain: tarifa, sanção e conflito redesenham rotas e custos — e criam janela para quem vende resiliência e eficiência. A pergunta é qual cadeia do seu cliente passa pelo ponto de tensão da manchete.",
+    "conexao": "Leia em par com «Trump saúda cessar-fogo de Natal entre Rússia e Ucrânia» (Al Jazeera), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Commodities",
+     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
+     "onde": [
+      {
+       "nome": "Trading Economics",
+       "url": "https://tradingeconomics.com/commodities"
+      },
+      {
+       "nome": "Al Jazeera",
+       "url": "https://www.aljazeera.com"
+      }
+     ]
+    },
+    {
+     "tema": "Semicondutores",
+     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
+     "onde": [
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      },
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    2,
+    6,
+    51
+   ]
+  },
+  {
+   "id": 14,
+   "cat": "negocios",
+   "catLabel": "Negócios & Estratégia",
+   "fonte": "Exame",
+   "titulo": "Mensagem de Natal para clientes: 20 opções para enviar e desejar boas festas",
+   "resumo": "Uma mensagem de Natal pode ser uma forma simples de demonstrar carinho e desejar boas festas, seja por mensagem, e-mail ou cartão personalizado",
+   "link": "https://exame.com/negocios/mensagem-de-natal-para-clientes-20-opcoes-para-enviar-e-desejar-boas-festas/",
+   "img": "https://classic.exame.com/wp-content/uploads/2026/12/Presente-de-Natal-1.jpg",
+   "imgAlt": "",
+   "ts": 1798156848000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«Uma mensagem de Natal pode ser uma forma simples de demonstrar carinho e desejar boas festas, seja por mensagem, e-mail ou cartão personalizado.» — trecho de: Exame",
+    "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
+    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    32,
+    38,
+    41
+   ]
+  },
+  {
+   "id": 15,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "Dealroom",
@@ -74,7 +753,7 @@
    "digest": {
     "diz": "",
     "portras": "Siga o dinheiro, não o demo: onde o capital entra em IA hoje é onde o mercado corporativo vai comprar em dois anos. Cada captação dessas revela uma dor que alguém validou com cheque — e um mapa de futuros concorrentes ou parceiros da SeeDs.",
-    "conexao": "Leia em par com «SAP entra em negociações exclusivas para adquirir a startup de IA…» (WEEX), nas conexões abaixo: os dois puxam o mesmo fio — negócio de ia. O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
+    "conexao": "Leia em par com «OAB contesta na Justiça a Enter, startup de IA jurídica de US$ 1,2…» (Paraíba Business), nas conexões abaixo: os dois puxam o mesmo fio — negócio de ia. O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
     "numeros": [
      "$309,000"
     ]
@@ -139,47 +818,13 @@
     }
    ],
    "rel": [
-    108,
     109,
-    107
+    113,
+    108
    ]
   },
   {
-   "id": 1,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "resumo": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d92ba288f1-1798148794.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d92ba288f1-1798148794.jpg?resize=1920%2C1440",
-   "ts": 1798155420000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Em ligação com Macron, presidente iraniano rejeita acusações de ataque cibernético",
-    "resumo": "O presidente francês insta Teerã a parar com as “ações hostis”, enquanto Paris culpa o IRGC por hacks em geladeiras de supermercados.",
-    "diz": "«Macron disse no X na quinta-feira que transmitiu a “mais forte condenação da França às ações hostis do Irã contra a França”.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Macron said on X on Thursday that he had conveyed France’s “strongest condemnation of Iran’s hostile actions against France”.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Comandante oriental da Líbia entrega comando militar ao filho em…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    3,
-    4,
-    6
-   ]
-  },
-  {
-   "id": 2,
+   "id": 16,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -202,81 +847,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    57,
-    60,
-    66
+    61,
+    63,
+    67
    ]
   },
   {
-   "id": 3,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Libya’s eastern commander hands military command to son in succession move",
-   "resumo": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798154854.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798154898000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Comandante oriental da Líbia entrega comando militar ao filho em movimento sucessório",
-    "resumo": "O comandante militar do leste da Líbia, Khalifa Haftar, entregou o controle das forças armadas ao seu filho, Saddam Haftar.",
-    "diz": "«O comandante militar do Leste da Líbia, Khalifa Haftar, entregou o controlo das forças armadas ao seu filho, Saddam Haftar.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Eastern Libya’s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    4,
-    6
-   ]
-  },
-  {
-   "id": 4,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "resumo": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "ts": 1798154069000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Tempestade na véspera de Natal traz caos de voos e alertas de enchentes para os EUA",
-    "resumo": "Juntamente com a interrupção das viagens, estavam em vigor alertas de inundações para áreas costeiras dos EUA e do Canadá, incluindo partes de Connecticut.",
-    "diz": "«Mais de 44 mil clientes em Connecticut estavam enfrentando interrupções, juntamente com 35 mil no estado de Nova York.» — trecho de: BBC World",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«More than 44,000 customers in Connecticut were experiencing outages along with 35,000 in New York state.» — trecho de: BBC World",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    6
-   ]
-  },
-  {
-   "id": 5,
+   "id": 17,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -301,58 +878,28 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    11,
-    16,
-    30
+    21,
+    24,
+    34
    ]
   },
   {
-   "id": 6,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "G1 Mundo",
-   "titulo": "Papa Leão XIV celebra Missa do Galo",
-   "resumo": "Papa Leão XIV celebra Missa do Galo Missa na Basílica de São Pedro começou às 18h. Este é o segundo Natal de Leão XIV à frente da Igreja Católica. O papa preside nesta quinta-feira (24) a tradicional Missa do Galo na Basílica de São Pedro, no Vaticano.. O nome Missa do Galo vem…",
-   "link": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
-   "img": "https://s2-g1.glbimg.com/XX1zNqzaS1KhV75DsW_fRC7lQJY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/F/baQBhhQVCkny4dRqz4iA/ap26355352819037-1-.jpg",
-   "imgAlt": "",
-   "ts": 1798153098000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«Papa Leão XIV leva a imagem do menino Jesus até o presépio e encerra a celebração da Missa do Galo na Basílica de São Pedro, no Vaticano.» — trecho de: G1 Mundo",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 7,
+   "id": 18,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
-   "fonte": "CNN Brasil",
-   "titulo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo",
-   "resumo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVJEeWtRS3A2LWxDZG1GRTRTNVRFUUo0VTVNb1VUVTNEYzNzRWlRZGhzaEYzdGxmNm9ZS1ZCaThBWWdKRFJ6THliYVFUYWVGUkNDcXFKa0k1SV9sQlVUWUFZM2pVQ2NsSnUwUkd4TGNYLUk3YnIyQVJtUWZIOWtDRTIwXzRuZEU2QVd6Y1pZRmVQS0xxUG00dFFBTzNSZ1J2LVk0YkUtd2VSeW0ySUduaXRJLVBTX0Ytbmd5NmpDeThGdkhScWtTd0d5WThXMHZJbl93TjljdEFsSkF0aXJXS3RHamIzYkI0?oc=5",
+   "fonte": "GZH",
+   "titulo": "PL da Inteligência Artificial: o que está em jogo para o Brasil?",
+   "resumo": "PL da Inteligência Artificial: o que está em jogo para o Brasil? GZH",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRm82eDJaWWtuYk0zSXJYcVZBRDVPQ2VReDRaM0p4aWdzU3JRVWV1a295c3JaU19xT3FNVEZyVmVXRFA2ZS1VRnFaZGk0Y0FuNmItODZ2SmkzQXNnRFI0c1NBVjRET1ZDb3czbUNUQ2d1QnRKRTZTWWJzQWtyQzlZSHF5Vk1pMy1ta1BvVjRoc1h4aTVJUUQ2Yk5mY1d1QTB2bWJiYXNrM2prYTYwWWhhZGRSN0J4UDhIME1rOVpWOEJSN0psVlVpOWUzS0JvTFh1b2xaU3RWeEg5RFIzXzdEZ1JjU0IwTE80QU1KR2dWSWxyZjZXNFhEbFlGNA?oc=5",
    "img": "",
    "imgAlt": "",
-   "ts": 1798152090000,
+   "ts": 1798152818000,
    "lang": "pt",
    "top": false,
    "pt": null,
    "temas": [
     "IA generativa",
-    "Semicondutores",
-    "Petróleo & energia"
+    "Semicondutores"
    ],
    "digest": {
     "diz": "",
@@ -420,13 +967,13 @@
     }
    ],
    "rel": [
-    8,
-    64,
-    70
+    19,
+    29,
+    37
    ]
   },
   {
-   "id": 8,
+   "id": 19,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -452,7 +999,7 @@
    "digest": {
     "diz": "«Is it not beautiful that AI agents chose art and companionship over work?» — trecho de: TechCrunch AI",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": [
      "40%"
     ]
@@ -517,13 +1064,13 @@
     }
    ],
    "rel": [
-    7,
-    64,
-    70
+    18,
+    29,
+    37
    ]
   },
   {
-   "id": 9,
+   "id": 20,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Prefeitura de Aracaju",
@@ -604,50 +1151,12 @@
    ],
    "rel": [
     82,
-    108,
-    12
+    22,
+    8
    ]
   },
   {
-   "id": 10,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "What’s behind the $1 trillion US holiday shopping spree?",
-   "resumo": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-   "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
-   "ts": 1798150101000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "O que está por trás da onda de compras de fim de ano de US$ 1 trilhão nos EUA?",
-    "resumo": "Os gastos nos EUA aumentam 5% nesta época de festas, apesar das preocupações persistentes sobre a acessibilidade e a inflação.",
-    "diz": "«O americano médio gastará mais de mil dólares apenas em presentes nesta época de festas, excluindo gastos em refeições especiais, festas ou viagens, descobriu uma pesquisa da Gallup.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«The average American will spend more than $1,000 on gifts alone this holiday season, excluding spending on special meals, parties or travel, a Gallup survey found.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": [
-     "$1 trillion",
-     "$1.01 trillion",
-     "$1,000"
-    ]
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 11,
+   "id": 21,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -670,13 +1179,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    16,
-    30
+    17,
+    24,
+    34
    ]
   },
   {
-   "id": 12,
+   "id": 22,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Arena de Notícias",
@@ -716,13 +1225,13 @@
     }
    ],
    "rel": [
-    9,
+    20,
     82,
-    0
+    15
    ]
   },
   {
-   "id": 13,
+   "id": 23,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -772,76 +1281,13 @@
     }
    ],
    "rel": [
-    9,
+    20,
     82,
-    17
+    8
    ]
   },
   {
-   "id": 14,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-   "resumo": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798147746.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798147746.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798147756000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Os capacetes azuis da ONU: quem arrisca a vida para manter a paz?",
-    "resumo": "Os dez principais contribuintes para as missões de paz da ONU são todos países do Sul Global.",
-    "diz": "«Ahmed Ghoneim, da Al Jazeera, explica quem financia estas missões e quem suporta o custo humano.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Al Jazeera’s Ahmed Ghoneim explains who funds these missions and who bears the human cost.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 15,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "G1 Mundo",
-   "titulo": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
-   "resumo": "Papa Leão XIV celebra Missa do Galo no Vaticano; mensagem de Natal destaca luz em meio à escuridão O papa Leão XIV celebra nesta quinta-feira (24) a tradicional Missa do Galo na Basílica de São Pedro, no Vaticano, em uma cerimônia que relembra o nascimento de Jesus Cristo e…",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/24/papa-leao-xiv-celebra-segunda-missa-do-galo-de-seu-pontificado-nesta-quinta-feira-24-no-vaticano.ghtml",
-   "img": "https://s2-g1.glbimg.com/O7hx3TgHWfgooL1MWcmGEkdsHUk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/u/93YNLhQuKluU8jtc77dw/2026-12-24t214125z-1556362208-rc2kepavlub9-rtrmadp-3-christmas-season-pope-eve.jpg",
-   "imgAlt": "",
-   "ts": 1798146882000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«Durante a Missa do Galo o papa Leão XIV pediu que a \"paz do Natal\" se espalhe pelo mundo .» — trecho de: G1 Mundo",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 16,
+   "id": 24,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -925,12 +1371,12 @@
    ],
    "rel": [
     81,
-    106,
-    7
+    107,
+    3
    ]
   },
   {
-   "id": 17,
+   "id": 25,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -947,19 +1393,19 @@
    "digest": {
     "diz": "«O país que mais se destaca é a Rússia, com nove regiões entre as 10 mais frias do mundo nesta tarde de quinta-feira, 24.» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    18,
-    22
+    8,
+    23,
+    26
    ]
   },
   {
-   "id": 18,
+   "id": 26,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1011,146 +1457,13 @@
     }
    ],
    "rel": [
-    44,
-    13,
-    17
+    49,
+    8,
+    23
    ]
   },
   {
-   "id": 19,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "resumo": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-   "ts": 1798145762000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "‘Estamos em constante alerta de combate’: Natal inquieto perto da linha de frente da Ucrânia quando o cessar-fogo começa",
-    "resumo": "As tropas perto de Sumy disseram à BBC que não hesitarão em agir se as forças russas parecerem estar se preparando para atacar.",
-    "diz": "«É a manhã da véspera de Natal, horas depois do início de um cessar-fogo de dois dias entre a Rússia e a Ucrânia.» — trecho de: BBC World",
-    "leitura": []
-   },
-   "temas": [
-    "Geopolítica & comércio"
-   ],
-   "digest": {
-    "diz": "«It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.» — trecho de: BBC World",
-    "portras": "Cada movimento EUA–China reprecifica tecnologia, chips e commodities. Ler o tabuleiro é ler o custo futuro da sua cadeia — e a agenda de risco que vai dominar a mesa do seu cliente no próximo trimestre.",
-    "conexao": "Leia em par com «Poderiam os cessar-fogo temporários levar a uma paz duradoura na…» (Al Jazeera), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Commodities",
-     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-     "onde": [
-      {
-       "nome": "Trading Economics",
-       "url": "https://tradingeconomics.com/commodities"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com"
-      }
-     ]
-    },
-    {
-     "tema": "Semicondutores",
-     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
-     "onde": [
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      },
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    27,
-    46,
-    63
-   ]
-  },
-  {
-   "id": 20,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "resumo": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
-   "ts": 1798145683000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Caminhada espacial na véspera de Natal interrompida por conector 'meticuloso' na Estação Espacial Internacional",
-    "resumo": "Dois astronautas flutuaram para fora para a missão urgente, mas não conseguiram desconectar uma das quatro linhas de amônia na bomba de refrigeração com defeito.",
-    "diz": "«Uma caminhada espacial na véspera de Natal destinada a substituir uma bomba defeituosa na Estação Espacial Internacional (ISS) foi prejudicada por um conector “meticuloso”, diz a Nasa.» — trecho de: BBC World",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«A Christmas Eve spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.» — trecho de: BBC World",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 21,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-   "resumo": "Palestinians mark a muted Christmas Eve under occupation.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798144218.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798144239000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Jerusalem Daily: Palestinos marcam uma véspera de Natal silenciosa",
-    "resumo": "Os palestinos marcam uma véspera de Natal silenciosa sob ocupação.",
-    "diz": "«Os palestinos marcam uma véspera de Natal silenciosa sob ocupação.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Palestinians mark a muted Christmas Eve under occupation.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    4
-   ]
-  },
-  {
-   "id": 22,
+   "id": 27,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1167,19 +1480,19 @@
    "digest": {
     "diz": "«As dezenas do concurso 1381 do Dia de Sorte foram sorteadas nesta quinta-feira (24), em São Paulo.» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 23,
+   "id": 28,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1196,53 +1509,108 @@
    "digest": {
     "diz": "«As dezenas do concurso número 2485 da Timemania foram sorteadas nesta quinta-feira (25), véspera de Natal, em São Paulo.» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 24,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "resumo": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d6cfa99fa-1798139130.jpg?resize=1920%2C1440",
-   "ts": 1798143899000,
-   "lang": "en",
+   "id": 29,
+   "cat": "ia",
+   "catLabel": "Inteligência Artificial",
+   "fonte": "Consultor Jurídico",
+   "titulo": "Inteligência artificial e processo penal: riscos da falsa neutralidade algorítmica",
+   "resumo": "Inteligência artificial e processo penal: riscos da falsa neutralidade algorítmica Consultor Jurídico",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdElzZnVjRjZBdXBHNGtabm9kNTZIZUlZbHpuYWJ1eW5IaEJ2Y3o3SlRwTFRqcDJFR3JpRWMwMmljTXpaT0FGLXRaZXR3eU16cVIzYlduQnNoNnZXTVBIeERmQUhVVV81SkJMck5nc0FfTTFJdUFjakphck1KLW11Ukp4dUI2bWRVekJBazhUb3FtcEVQdENFWGt4aHl4b3ZOQjVvXzRlSWpXdlBRaS1wdEI2X2tOZ1NYaUk0?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798143884000,
+   "lang": "pt",
    "top": false,
-   "pt": {
-    "titulo": "Tempestade violenta deixa mais de 250 mil lares nos EUA impotentes antes do Natal",
-    "resumo": "Uma enorme tempestade de inverno que cruzou o país atingiu a rede elétrica dos EUA, impedindo voos e prejudicando as viagens de férias em todo o país.",
-    "diz": "«No final da quarta-feira e na manhã de quinta-feira, a tempestade avançou para o leste, inundando a Costa Leste com chuvas torrenciais e provocando ventos fortes.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
+   "pt": null,
+   "temas": [
+    "IA generativa",
+    "Semicondutores"
+   ],
    "digest": {
-    "diz": "«By late Wednesday and into Thursday morning, the tempest barreled eastward, drenching the East Coast in torrential rain and whipping up punishing winds.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Em ligação com Macron, presidente iraniano rejeita acusações de ataque…» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "diz": "",
+    "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
-   "correl": [],
+   "correl": [
+    {
+     "tema": "Semicondutores & data centers",
+     "efeito": "Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+     "onde": [
+      {
+       "nome": "SemiAnalysis",
+       "url": "https://semianalysis.com"
+      },
+      {
+       "nome": "TechCrunch AI",
+       "url": "https://techcrunch.com/category/artificial-intelligence/"
+      }
+     ]
+    },
+    {
+     "tema": "Mercado de trabalho",
+     "efeito": "Funções comerciais e de atendimento são redesenhadas antes das demais — vagas e demissões em tech contam essa história primeiro.",
+     "onde": [
+      {
+       "nome": "LinkedIn Economic Graph",
+       "url": "https://economicgraph.linkedin.com"
+      },
+      {
+       "nome": "Layoffs.fyi",
+       "url": "https://layoffs.fyi"
+      }
+     ]
+    },
+    {
+     "tema": "Regulação de IA",
+     "efeito": "AI Act na Europa e PL 2338 no Brasil definem o custo de compliance de quem vende IA.",
+     "onde": [
+      {
+       "nome": "MIT Tech Review",
+       "url": "https://www.technologyreview.com"
+      },
+      {
+       "nome": "Senado · PL 2338",
+       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+      }
+     ]
+    },
+    {
+     "tema": "Geopolítica Taiwan–EUA–China",
+     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+     "onde": [
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      },
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      }
+     ]
+    }
+   ],
    "rel": [
-    1,
-    3,
-    4
+    18,
+    19,
+    37
    ]
   },
   {
-   "id": 25,
+   "id": 30,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1259,7 +1627,7 @@
    "digest": {
     "diz": "«Quanto mais números marcar, maior o preço da aposta e maiores as chances de ganhar.​​​​​​​​» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "R$ 3,00."
     ]
@@ -1267,13 +1635,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 26,
+   "id": 31,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1290,7 +1658,7 @@
    "digest": {
     "diz": "«As 15 dezenas do concurso número 3863 da Lotofácil foram sorteadas nesta quinta-feira (24), noite de Natal, em São Paulo.» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "R$ 2.000.000"
     ]
@@ -1298,78 +1666,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 27,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "resumo": "Zelenskyy and EU call for short pauses to become long-term peace.",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798139042.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798139042.jpg?resize=1919%2C1080&quality=80",
-   "ts": 1798143569000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Poderiam os cessar-fogo temporários levar a uma paz duradoura na Ucrânia?",
-    "resumo": "Zelenskyy e a UE apelam a pequenas pausas para se transformarem em paz a longo prazo.",
-    "diz": "«Os líderes da União Europeia apoiam os apelos ucranianos para prolongar os cessar-fogo temporários com a Rússia.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [
-    "Geopolítica & comércio"
-   ],
-   "digest": {
-    "diz": "«European Union leaders back Ukrainian calls to extend the temporary holiday ceasefires with Russia.» — trecho de: Al Jazeera",
-    "portras": "Geopolítica virou variável de supply chain: tarifa, sanção e conflito redesenham rotas e custos — e criam janela para quem vende resiliência e eficiência. A pergunta é qual cadeia do seu cliente passa pelo ponto de tensão da manchete.",
-    "conexao": "Leia em par com «‘Estamos em constante alerta de combate’: Natal inquieto perto da linha…» (BBC World), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Commodities",
-     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-     "onde": [
-      {
-       "nome": "Trading Economics",
-       "url": "https://tradingeconomics.com/commodities"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com"
-      }
-     ]
-    },
-    {
-     "tema": "Semicondutores",
-     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
-     "onde": [
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      },
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    19,
-    46,
-    63
-   ]
-  },
-  {
-   "id": 28,
+   "id": 32,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -1391,7 +1694,7 @@
    "digest": {
     "diz": "",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A aposta em infraestrutura mais subvalorizada da década» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "$2.7 billion"
     ]
@@ -1399,13 +1702,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    33,
-    36,
-    39
+    14,
+    38,
+    41
    ]
   },
   {
-   "id": 29,
+   "id": 33,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1422,19 +1725,19 @@
    "digest": {
     "diz": "«O novo número divulgado pelo Ministério Público local surge após as autoridades terem confirmado, na quarta-feira, 54 mortes.» — trecho de: InfoMoney",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 30,
+   "id": 34,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -1459,13 +1762,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
-   "id": 31,
+   "id": 35,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -1534,13 +1837,13 @@
     }
    ],
    "rel": [
-    44,
-    63,
-    69
+    49,
+    65,
+    70
    ]
   },
   {
-   "id": 32,
+   "id": 36,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "The Business Journals",
@@ -1564,7 +1867,7 @@
    "digest": {
     "diz": "",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «(MSFT) tem desempenho superior à medida que os investimentos em IA se…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -1599,13 +1902,103 @@
     }
    ],
    "rel": [
-    61,
-    65,
+    3,
+    66,
     75
    ]
   },
   {
-   "id": 33,
+   "id": 37,
+   "cat": "ia",
+   "catLabel": "Inteligência Artificial",
+   "fonte": "CNN Brasil",
+   "titulo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo",
+   "resumo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRVJEeWtRS3A2LWxDZG1GRTRTNVRFUUo0VTVNb1VUVTNEYzNzRWlRZGhzaEYzdGxmNm9ZS1ZCaThBWWdKRFJ6THliYVFUYWVGUkNDcXFKa0k1SV9sQlVUWUFZM2pVQ2NsSnUwUkd4TGNYLUk3YnIyQVJtUWZIOWtDRTIwXzRuZEU2QVd6Y1pZRmVQS0xxUG00dFFBTzNSZ1J2LVk0YkUtd2VSeW0ySUduaXRJLVBTX0Ytbmd5NmpDeThGdkhScWtTd0d5WThXMHZJbl93TjljdEFsSkF0aXJXS3RHamIzYkI0?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798141290000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "IA generativa",
+    "Semicondutores",
+    "Petróleo & energia"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Semicondutores & data centers",
+     "efeito": "Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+     "onde": [
+      {
+       "nome": "SemiAnalysis",
+       "url": "https://semianalysis.com"
+      },
+      {
+       "nome": "TechCrunch AI",
+       "url": "https://techcrunch.com/category/artificial-intelligence/"
+      }
+     ]
+    },
+    {
+     "tema": "Mercado de trabalho",
+     "efeito": "Funções comerciais e de atendimento são redesenhadas antes das demais — vagas e demissões em tech contam essa história primeiro.",
+     "onde": [
+      {
+       "nome": "LinkedIn Economic Graph",
+       "url": "https://economicgraph.linkedin.com"
+      },
+      {
+       "nome": "Layoffs.fyi",
+       "url": "https://layoffs.fyi"
+      }
+     ]
+    },
+    {
+     "tema": "Regulação de IA",
+     "efeito": "AI Act na Europa e PL 2338 no Brasil definem o custo de compliance de quem vende IA.",
+     "onde": [
+      {
+       "nome": "MIT Tech Review",
+       "url": "https://www.technologyreview.com"
+      },
+      {
+       "nome": "Senado · PL 2338",
+       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
+      }
+     ]
+    },
+    {
+     "tema": "Geopolítica Taiwan–EUA–China",
+     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+     "onde": [
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      },
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    18,
+    19,
+    29
+   ]
+  },
+  {
+   "id": 38,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -1664,13 +2057,13 @@
     }
    ],
    "rel": [
-    46,
-    7,
-    8
+    51,
+    18,
+    19
    ]
   },
   {
-   "id": 34,
+   "id": 39,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "BBC Business",
@@ -1692,19 +2085,19 @@
    "digest": {
     "diz": "«Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.» — trecho de: BBC Business",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 35,
+   "id": 40,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -1729,13 +2122,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
-   "id": 36,
+   "id": 41,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -1757,19 +2150,19 @@
    "digest": {
     "diz": "",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    39
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 37,
+   "id": 42,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Ars Technica",
@@ -1797,13 +2190,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
-   "id": 38,
+   "id": 43,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "G1 Economia",
@@ -1820,7 +2213,7 @@
    "digest": {
     "diz": "«Apelidada pela mídia local de \"o divórcio do século\", a saga judicial de nove anos sobre finanças e propriedade corporativa prendeu a atenção da Coreia do Sul.» — trecho de: G1 Economia",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "US$ 700 milhões",
      "US$ 706 milhões"
@@ -1829,13 +2222,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 39,
+   "id": 44,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -1859,7 +2252,7 @@
    "digest": {
     "diz": "",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -1908,13 +2301,13 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    16
+    18,
+    19,
+    24
    ]
   },
   {
-   "id": 40,
+   "id": 45,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "The Verge AI",
@@ -1936,7 +2329,7 @@
    "digest": {
     "diz": "«While the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu now sees it as just one device in a network of hardware running OS3.» — trecho de: The Verge AI",
     "portras": "Movimento relevante no ecossistema de IA. A pergunta útil: isso muda o custo, a velocidade ou o risco de alguma decisão sua nos próximos 90 dias?",
-    "conexao": "Dialoga com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "$20"
     ]
@@ -1944,13 +2337,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    7,
-    8,
-    62
+    18,
+    19,
+    29
    ]
   },
   {
-   "id": 41,
+   "id": 46,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
@@ -1978,13 +2371,42 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    43
+    20,
+    22,
+    47
    ]
   },
   {
-   "id": 42,
+   "id": 47,
+   "cat": "empreendedorismo",
+   "catLabel": "Empreendedorismo",
+   "fonte": "Startups.com.br",
+   "titulo": "Superlógica traz novo Diretor de Relacionamento",
+   "resumo": "José Eduardo Andrade, novo Diretor de Relacionamento (Imagem: Divulgação) Executivo chega para ampliar a base de clientes da Superlógica e fortalecer a atuação integrada nos mercados condominial e imobiliário O post Superlógica traz novo Diretor de Relacionamento apareceu…",
+   "link": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
+   "img": "https://uploads.startups.com.br/2026/12/Danca-das-Cadeiras-Versao-fundo-preto-Jose-Eduardo-Andrade.jpg",
+   "imgAlt": "",
+   "ts": 1798135200000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«José Eduardo combina experiência empreendedora, conhecimento do setor imobiliário e uma trajetória dedicada à construção de negócios de tecnologia.» — trecho de: Startups.com.br",
+    "portras": "História de empreendedor é laboratório aberto. Extraia o padrão replicável (nicho, canal, modelo), não a inspiração.",
+    "conexao": "Dialoga com «Balanço 2026: Fundat avança na geração de emprego e renda com ações de…» (Prefeitura de Aracaju), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    20,
+    22,
+    46
+   ]
+  },
+  {
+   "id": 48,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -2038,42 +2460,13 @@
     }
    ],
    "rel": [
-    45,
-    7,
-    8
+    50,
+    18,
+    19
    ]
   },
   {
-   "id": 43,
-   "cat": "empreendedorismo",
-   "catLabel": "Empreendedorismo",
-   "fonte": "Startups.com.br",
-   "titulo": "Superlógica traz novo Diretor de Relacionamento",
-   "resumo": "José Eduardo Andrade, novo Diretor de Relacionamento (Imagem: Divulgação) Executivo chega para ampliar a base de clientes da Superlógica e fortalecer a atuação integrada nos mercados condominial e imobiliário O post Superlógica traz novo Diretor de Relacionamento apareceu…",
-   "link": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
-   "img": "https://uploads.startups.com.br/2026/12/Danca-das-Cadeiras-Versao-fundo-preto-Jose-Eduardo-Andrade.jpg",
-   "imgAlt": "",
-   "ts": 1798135200000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«José Eduardo combina experiência empreendedora, conhecimento do setor imobiliário e uma trajetória dedicada à construção de negócios de tecnologia.» — trecho de: Startups.com.br",
-    "portras": "História de empreendedor é laboratório aberto. Extraia o padrão replicável (nicho, canal, modelo), não a inspiração.",
-    "conexao": "Dialoga com «Balanço 2026: Fundat avança na geração de emprego e renda com ações de…» (Prefeitura de Aracaju), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    9,
-    12,
-    41
-   ]
-  },
-  {
-   "id": 44,
+   "id": 49,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -2160,13 +2553,13 @@
     }
    ],
    "rel": [
-    31,
-    63,
-    69
+    35,
+    65,
+    70
    ]
   },
   {
-   "id": 45,
+   "id": 50,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -2224,13 +2617,13 @@
     }
    ],
    "rel": [
-    42,
-    7,
-    8
+    48,
+    18,
+    19
    ]
   },
   {
-   "id": 46,
+   "id": 51,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2314,12 +2707,12 @@
    ],
    "rel": [
     101,
-    33,
-    7
+    38,
+    2
    ]
   },
   {
-   "id": 47,
+   "id": 52,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "G1 Economia",
@@ -2336,7 +2729,7 @@
    "digest": {
     "diz": "«O Ministério da Agricultura e Pecuária (Mapa) registrou, em 2026, o primeiro herbicida biológico do Brasil, também chamado de bioherbicida.» — trecho de: G1 Economia",
     "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "46,5%"
     ]
@@ -2344,13 +2737,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    13,
-    17,
-    18
+    8,
+    23,
+    25
    ]
   },
   {
-   "id": 48,
+   "id": 53,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2367,19 +2760,19 @@
    "digest": {
     "diz": "«Presidente americano Donald Trump anunciou que decidirá em semanas sobre possível ação militar contra Cuba.» — trecho de: Exame",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 49,
+   "id": 54,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -2401,19 +2794,19 @@
    "digest": {
     "diz": "",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 50,
+   "id": 55,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -2436,13 +2829,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
-   "id": 51,
+   "id": 56,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -2464,23 +2857,23 @@
    "digest": {
     "diz": "",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 52,
+   "id": 57,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
-   "titulo": "He Went Blind in His 40s. Now He Says He’s Worth $1B and ‘Helping Others See What They Do Not See’",
+   "titulo": "He Went Blind in His 40s. Now He’s Worth $1B and ‘Helping Others See What They Do Not See’",
    "resumo": "When Unblinded co-founder Sean Callagy started losing his sight, he refused to end up blind and broke.",
    "link": "https://www.entrepreneur.com/building-a-business/entrepreneurship/he-went-blind-in-his-40s-now-he-says-hes-worth-1b-and-helping-others",
    "img": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/6D9BE5E4-DA0A-4405-8C3E-EE94A234321F_1_201_a.jpeg",
@@ -2489,7 +2882,7 @@
    "lang": "en",
    "top": false,
    "pt": {
-    "titulo": "Ele ficou cego aos 40 anos. Agora ele diz que vale US$ 1 bilhão e ‘ajuda os outros a ver o que não veem’",
+    "titulo": "Ele ficou cego aos 40 anos. Agora ele vale US$ 1 bilhão e ‘ajuda os outros a ver o que não veem’",
     "resumo": "Quando o cofundador da Unblinded, Sean Callagy, começou a perder a visão, ele se recusou a ficar cego e quebrou.",
     "diz": "«Hoje, a Callagy é proprietária da Callagy Law e da Callagy Recovery, que ajudam médicos e hospitais a cobrar o que as seguradoras lhes devem, com clientes em todos os 50 estados.» — trecho de: Entrepreneur",
     "leitura": []
@@ -2507,13 +2900,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
-   "id": 53,
+   "id": 58,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2530,19 +2923,19 @@
    "digest": {
     "diz": "«A EXAME reuniu 10 brincadeiras de Natal para fazer com a família , antes ou depois da ceia.» — trecho de: Exame",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 54,
+   "id": 59,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2559,50 +2952,19 @@
    "digest": {
     "diz": "«Os bancos não abrem nesta sexta-feira, 25 de dezembro , feriado nacional de Natal .» — trecho de: Exame",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 55,
-   "cat": "economia",
-   "catLabel": "Economia",
-   "fonte": "G1 Economia",
-   "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
-   "resumo": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base…",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
-   "img": "https://s2-g1.glbimg.com/BjgIzyXsGg2XoP45IiCC883sVZE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/A/HQ58dUTHS5mQUHilXI9Q/reutersmike-blake-monsanto-cos-roundup-is-shown-for-sale-in-encinitas-california.jpg",
-   "imgAlt": "",
-   "ts": 1798130719000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«Os pacientes afirmam que desenvolveram câncer após serem expostos ao produto.» — trecho de: G1 Economia",
-    "portras": "Sinal macro que altera o ambiente de decisão dos seus clientes. Ajuste timing e argumento ao ciclo — ROI curto em aperto, transformação em afrouxamento.",
-    "conexao": "Dialoga com «Trump assina memorando para impedir a transferência de empregos…» (InfoMoney), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": [
-     "US$ 7,25 bilhões"
-    ]
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    13,
-    17,
-    18
-   ]
-  },
-  {
-   "id": 56,
+   "id": 60,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -2624,19 +2986,19 @@
    "digest": {
     "diz": "",
     "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Mensagem de Natal para clientes: 20 opções para enviar e desejar boas…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    33,
-    36
+    14,
+    32,
+    38
    ]
   },
   {
-   "id": 57,
+   "id": 61,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -2664,13 +3026,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    60,
-    66
+    16,
+    63,
+    67
    ]
   },
   {
-   "id": 58,
+   "id": 62,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
@@ -2701,42 +3063,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
-   "id": 59,
-   "cat": "negocios",
-   "catLabel": "Negócios & Estratégia",
-   "fonte": "Exame",
-   "titulo": "Que horas estreia a nova série de Harry Potter na HBO Max?",
-   "resumo": "Série adapta o primeiro livro da saga e apresenta um novo elenco para interpretar Harry, Rony e Hermione",
-   "link": "https://exame.com/pop/que-horas-estreia-a-nova-serie-de-harry-potter-na-hbo-max/",
-   "img": "https://classic.exame.com/wp-content/uploads/2026/12/dominic-mclaughlinAidan-Monaghan-HBO.jpg",
-   "imgAlt": "",
-   "ts": 1798129586000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«A nova série de \"Harry Potter\" estreia nesta sexta-feira, 25 de dezembro, às 5h (horário de Brasília) , na HBO Max.» — trecho de: Exame",
-    "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «A Pizza Hut cumpriu sua promessa de fechar centenas de lojas este ano:…» (Fast Company), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    28,
-    33,
-    36
-   ]
-  },
-  {
-   "id": 60,
+   "id": 63,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -2776,103 +3109,13 @@
     }
    ],
    "rel": [
-    2,
-    57,
-    66
+    16,
+    61,
+    67
    ]
   },
   {
-   "id": 61,
-   "cat": "vendas",
-   "catLabel": "Vendas & Growth",
-   "fonte": "Yahoo Finance",
-   "titulo": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
-   "resumo": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1798128490000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "(MSFT) tem desempenho superior à medida que os investimentos em IA se traduzem em aceleração do crescimento da receita",
-    "resumo": "(MSFT) supera o desempenho à medida que os investimentos em IA se traduzem em aceleração do crescimento da receita Yahoo Finance",
-    "diz": "",
-    "leitura": []
-   },
-   "temas": [
-    "Vendas & growth",
-    "Big techs"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Crescimento de vendas raramente é sorte: por trás há uma alavanca — canal, preço, proposta ou tecnologia. Identifique qual delas moveu esse resultado e pergunte o que a mesma alavanca faria no seu contexto.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Tecnologia comercial",
-     "efeito": "Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
-     "onde": [
-      {
-       "nome": "HubSpot Sales",
-       "url": "https://blog.hubspot.com/sales"
-      },
-      {
-       "nome": "Salesforce Blog",
-       "url": "https://www.salesforce.com/blog/"
-      }
-     ]
-    },
-    {
-     "tema": "Consumo & juros",
-     "efeito": "Resultado de vendas forte sustenta a tese de consumo resiliente — e recalibra a régua de metas do próximo ciclo.",
-     "onde": [
-      {
-       "nome": "InfoMoney",
-       "url": "https://www.infomoney.com.br"
-      },
-      {
-       "nome": "CNC",
-       "url": "https://portaldocomercio.org.br"
-      }
-     ]
-    },
-    {
-     "tema": "Antitruste & regulação",
-     "efeito": "Decisões nos EUA e na UE podem abrir (ou fechar) espaço para players menores.",
-     "onde": [
-      {
-       "nome": "The Verge",
-       "url": "https://www.theverge.com/tech"
-      },
-      {
-       "nome": "Politico Tech",
-       "url": "https://www.politico.com/technology"
-      }
-     ]
-    },
-    {
-     "tema": "Capex de IA",
-     "efeito": "O investimento em data centers das big techs é o principal motor do ciclo atual de IA.",
-     "onde": [
-      {
-       "nome": "CNBC Tech",
-       "url": "https://www.cnbc.com/technology/"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    32,
-    65,
-    75
-   ]
-  },
-  {
-   "id": 62,
+   "id": 64,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -2896,7 +3139,7 @@
    "digest": {
     "diz": "«Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .» — trecho de: TechCrunch AI",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -2945,13 +3188,13 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    64
+    18,
+    19,
+    29
    ]
   },
   {
-   "id": 63,
+   "id": 65,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -3035,102 +3278,13 @@
     }
    ],
    "rel": [
-    31,
-    44,
-    69
-   ]
-  },
-  {
-   "id": 64,
-   "cat": "ia",
-   "catLabel": "Inteligência Artificial",
-   "fonte": "GZH",
-   "titulo": "PL da Inteligência Artificial: o que está em jogo para o Brasil?",
-   "resumo": "PL da Inteligência Artificial: o que está em jogo para o Brasil? GZH",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRm82eDJaWWtuYk0zSXJYcVZBRDVPQ2VReDRaM0p4aWdzU3JRVWV1a295c3JaU19xT3FNVEZyVmVXRFA2ZS1VRnFaZGk0Y0FuNmItODZ2SmkzQXNnRFI0c1NBVjRET1ZDb3czbUNUQ2d1QnRKRTZTWWJzQWtyQzlZSHF5Vk1pMy1ta1BvVjRoc1h4aTVJUUQ2Yk5mY1d1QTB2bWJiYXNrM2prYTYwWWhhZGRSN0J4UDhIME1rOVpWOEJSN0psVlVpOWUzS0JvTFh1b2xaU3RWeEg5RFIzXzdEZ1JjU0IwTE80QU1KR2dWSWxyZjZXNFhEbFlGNA?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1798127799000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [
-    "IA generativa",
-    "Semicondutores"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Semicondutores & data centers",
-     "efeito": "Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
-     "onde": [
-      {
-       "nome": "SemiAnalysis",
-       "url": "https://semianalysis.com"
-      },
-      {
-       "nome": "TechCrunch AI",
-       "url": "https://techcrunch.com/category/artificial-intelligence/"
-      }
-     ]
-    },
-    {
-     "tema": "Mercado de trabalho",
-     "efeito": "Funções comerciais e de atendimento são redesenhadas antes das demais — vagas e demissões em tech contam essa história primeiro.",
-     "onde": [
-      {
-       "nome": "LinkedIn Economic Graph",
-       "url": "https://economicgraph.linkedin.com"
-      },
-      {
-       "nome": "Layoffs.fyi",
-       "url": "https://layoffs.fyi"
-      }
-     ]
-    },
-    {
-     "tema": "Regulação de IA",
-     "efeito": "AI Act na Europa e PL 2338 no Brasil definem o custo de compliance de quem vende IA.",
-     "onde": [
-      {
-       "nome": "MIT Tech Review",
-       "url": "https://www.technologyreview.com"
-      },
-      {
-       "nome": "Senado · PL 2338",
-       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
-      }
-     ]
-    },
-    {
-     "tema": "Geopolítica Taiwan–EUA–China",
-     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-     "onde": [
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      },
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    7,
-    8,
+    35,
+    49,
     70
    ]
   },
   {
-   "id": 65,
+   "id": 66,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "Trefis",
@@ -3154,7 +3308,7 @@
    "digest": {
     "diz": "",
     "portras": "Crescimento de vendas raramente é sorte: por trás há uma alavanca — canal, preço, proposta ou tecnologia. Identifique qual delas moveu esse resultado e pergunte o que a mesma alavanca faria no seu contexto.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -3189,13 +3343,13 @@
     }
    ],
    "rel": [
-    32,
-    61,
+    3,
+    36,
     75
    ]
   },
   {
-   "id": 66,
+   "id": 67,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -3218,13 +3372,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
-   "id": 67,
+   "id": 68,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "The Verge",
@@ -3257,13 +3411,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
-   "id": 68,
+   "id": 69,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -3286,13 +3440,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
-   "id": 69,
+   "id": 70,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -3366,98 +3520,9 @@
     }
    ],
    "rel": [
-    31,
-    44,
-    63
-   ]
-  },
-  {
-   "id": 70,
-   "cat": "ia",
-   "catLabel": "Inteligência Artificial",
-   "fonte": "UOL",
-   "titulo": "Opinião - Rosana Hermann: Os famosos estão preparados para o mundo da inteligência artificial?",
-   "resumo": "Opinião - Rosana Hermann: Os famosos estão preparados para o mundo da inteligência artificial? UOL",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1lBZzdjQlU3cUdlVmtxUVFpYVhZY2ZhYmZELVJTS0FUTm5tdUFvNG5UQVJpWnJaWVFlWm9SSzIwTEFibENqWlZRZkFnblZpR1ZSU2I1bEplNmNjamtNY1Nia1FtUXptSXJ5UjN5SnlJcDZMd1NjOU5WeUlrVlYyNWZia041Y1M3UVNjaXJkbVFxWDlSYVFDZjl5WDhjWFE3SkdTVThEN0RCTDFuVFE1N3RMMEpkYk5IblpOOHppcUpTUkV0Y2lKSUxTN3BBc2FK?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1798124613000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [
-    "IA generativa",
-    "Semicondutores"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Semicondutores & data centers",
-     "efeito": "Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
-     "onde": [
-      {
-       "nome": "SemiAnalysis",
-       "url": "https://semianalysis.com"
-      },
-      {
-       "nome": "TechCrunch AI",
-       "url": "https://techcrunch.com/category/artificial-intelligence/"
-      }
-     ]
-    },
-    {
-     "tema": "Mercado de trabalho",
-     "efeito": "Funções comerciais e de atendimento são redesenhadas antes das demais — vagas e demissões em tech contam essa história primeiro.",
-     "onde": [
-      {
-       "nome": "LinkedIn Economic Graph",
-       "url": "https://economicgraph.linkedin.com"
-      },
-      {
-       "nome": "Layoffs.fyi",
-       "url": "https://layoffs.fyi"
-      }
-     ]
-    },
-    {
-     "tema": "Regulação de IA",
-     "efeito": "AI Act na Europa e PL 2338 no Brasil definem o custo de compliance de quem vende IA.",
-     "onde": [
-      {
-       "nome": "MIT Tech Review",
-       "url": "https://www.technologyreview.com"
-      },
-      {
-       "nome": "Senado · PL 2338",
-       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
-      }
-     ]
-    },
-    {
-     "tema": "Geopolítica Taiwan–EUA–China",
-     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-     "onde": [
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      },
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    7,
-    8,
-    64
+    35,
+    49,
+    65
    ]
   },
   {
@@ -3570,9 +3635,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
@@ -3600,7 +3665,7 @@
    "digest": {
     "diz": "«With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same.» — trecho de: TechCrunch AI",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -3649,9 +3714,9 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    62
+    18,
+    19,
+    29
    ]
   },
   {
@@ -3672,15 +3737,15 @@
    "digest": {
     "diz": "",
     "portras": "Movimento relevante no ecossistema de IA. A pergunta útil: isso muda o custo, a velocidade ou o risco de alguma decisão sua nos próximos 90 dias?",
-    "conexao": "Dialoga com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    7,
-    8,
-    40
+    18,
+    19,
+    29
    ]
   },
   {
@@ -3708,7 +3773,7 @@
    "digest": {
     "diz": "",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -3743,9 +3808,9 @@
     }
    ],
    "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   },
   {
@@ -3773,7 +3838,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "0.24%"
     ]
@@ -3824,9 +3889,9 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    62
+    18,
+    19,
+    29
    ]
   },
   {
@@ -3862,9 +3927,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    16
+    17,
+    21,
+    24
    ]
   },
   {
@@ -3887,7 +3952,7 @@
    "digest": {
     "diz": "",
     "portras": "Semicondutor é o petróleo da economia digital: quem controla chip controla o ritmo da IA. O que acontece aqui chega ao mercado de software e serviços com seis meses de atraso — é vantagem de leitura para quem acompanha.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -3922,9 +3987,9 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    64
+    18,
+    19,
+    29
    ]
   },
   {
@@ -3947,7 +4012,7 @@
    "digest": {
     "diz": "",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -3982,9 +4047,9 @@
     }
    ],
    "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   },
   {
@@ -4010,15 +4075,15 @@
    "digest": {
     "diz": "«Because all of that potential compute power could scar the night sky, as well as hamstring our ability to learn about the cosmos around us.» — trecho de: The Verge AI",
     "portras": "Movimento relevante no ecossistema de IA. A pergunta útil: isso muda o custo, a velocidade ou o risco de alguma decisão sua nos próximos 90 dias?",
-    "conexao": "Dialoga com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    7,
-    8,
-    40
+    18,
+    19,
+    29
    ]
   },
   {
@@ -4110,8 +4175,8 @@
     }
    ],
    "rel": [
-    106,
-    16,
+    107,
+    24,
     71
    ]
   },
@@ -4196,9 +4261,9 @@
     }
    ],
    "rel": [
-    9,
-    108,
-    12
+    20,
+    22,
+    8
    ]
   },
   {
@@ -4319,9 +4384,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -4349,7 +4414,7 @@
    "digest": {
     "diz": "",
     "portras": "Crescimento de vendas raramente é sorte: por trás há uma alavanca — canal, preço, proposta ou tecnologia. Identifique qual delas moveu esse resultado e pergunte o que a mesma alavanca faria no seu contexto.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -4384,9 +4449,9 @@
     }
    ],
    "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   },
   {
@@ -4410,7 +4475,7 @@
    "digest": {
     "diz": "",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «A inteligência artificial ajudou a descobrir um mundo oculto em nosso…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «PL da Inteligência Artificial: o que está em jogo para o Brasil?» (GZH), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -4473,9 +4538,9 @@
     }
    ],
    "rel": [
-    7,
-    8,
-    64
+    18,
+    19,
+    29
    ]
   },
   {
@@ -4507,9 +4572,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -4635,9 +4700,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -4833,7 +4898,7 @@
    "digest": {
     "diz": "«Audo Faleiro deve dar a primeira declaração como ministro na primeira semana de janeiro, após tomar posse em 5 de janeiro.» — trecho de: G1 Política",
     "portras": "Temporada de balanços é inteligência competitiva gratuita: as calls de resultados dos seus clientes — e dos concorrentes deles — revelam prioridades de investimento antes de qualquer RFP.",
-    "conexao": "Leia em par com «Balanço 2026: Fundat avança na geração de emprego e renda com ações de…» (Prefeitura de Aracaju), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
+    "conexao": "Leia em par com «Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis,…» (G1 Economia), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
     "numeros": []
    },
    "leitura": [],
@@ -4854,9 +4919,9 @@
     }
    ],
    "rel": [
-    9,
-    82,
-    95
+    8,
+    12,
+    20
    ]
   },
   {
@@ -4883,9 +4948,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -4917,9 +4982,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -4949,7 +5014,7 @@
    "digest": {
     "diz": "«Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand.» — trecho de: OilPrice",
     "portras": "Big techs definem a infraestrutura sobre a qual todo mundo vende — mudança de plataforma, preço ou política delas é mudança no seu campo de jogo. O que elas cortam ou dobram hoje vira tendência de orçamento corporativo em dois trimestres.",
-    "conexao": "Leia em par com «SAP entra em negociações exclusivas para adquirir a startup de IA…» (WEEX), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — big techs. Decisões nos EUA e na UE podem abrir (ou fechar) espaço para players menores.",
     "numeros": [
      "$900 billion",
      "$2.5 trillion",
@@ -5013,9 +5078,9 @@
     }
    ],
    "rel": [
-    108,
-    0,
-    8
+    3,
+    8,
+    12
    ]
   },
   {
@@ -5042,9 +5107,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    57,
-    60
+    16,
+    61,
+    63
    ]
   },
   {
@@ -5122,9 +5187,9 @@
     }
    ],
    "rel": [
-    31,
-    44,
-    63
+    35,
+    49,
+    65
    ]
   },
   {
@@ -5199,9 +5264,9 @@
     }
    ],
    "rel": [
-    31,
-    44,
-    63
+    35,
+    49,
+    65
    ]
   },
   {
@@ -5322,9 +5387,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
@@ -5419,9 +5484,9 @@
     }
    ],
    "rel": [
-    46,
-    63,
-    7
+    51,
+    65,
+    2
    ]
   },
   {
@@ -5453,9 +5518,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
@@ -5492,9 +5557,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
@@ -5528,9 +5593,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    12,
-    41
+    20,
+    22,
+    46
    ]
   },
   {
@@ -5553,7 +5618,7 @@
    "digest": {
     "diz": "«A Rank, empresa de tecnologia e inteligência de marketing, quer ultrapassar R$ 100 milhões em receita até 2029.» — trecho de: Startups.com.br",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «Haikuri, startup de inventário de vestuário e IA, levanta US$ 309.000…» (Dealroom), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": [
      "R$ 100",
      "R$ 100 milhões",
@@ -5593,13 +5658,78 @@
     }
    ],
    "rel": [
-    0,
-    32,
-    61
+    3,
+    15,
+    36
    ]
   },
   {
    "id": 106,
+   "cat": "vendas",
+   "catLabel": "Vendas & Growth",
+   "fonte": "CMSWire",
+   "titulo": "The Next Frontier of B2B Revenue Growth Is Customer Experience",
+   "resumo": "The Next Frontier of B2B Revenue Growth Is Customer Experience CMSWire",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN01KMGpfaTgwVHlwb0x3NGJlWjF1V2d6b2d6OFQ0Zk5SWUFYWTJ5bkhUNDh0WGdBZXNPUC1zaVZXVzdCUmNwXzRoaS1KRGN5QUp4N01VYVpKM0NTNHdPSkdaeFFGZXZBbTVXLUw4eVdrRzJLaEx4TmtPc0x4T3duaGhEbHRXd28?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798043029000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "A próxima fronteira do crescimento da receita B2B é a experiência do cliente",
+    "resumo": "A próxima fronteira do crescimento da receita B2B é a experiência do cliente CMSWire",
+    "diz": "",
+    "leitura": []
+   },
+   "temas": [
+    "Vendas & growth"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "Crescimento de vendas raramente é sorte: por trás há uma alavanca — canal, preço, proposta ou tecnologia. Identifique qual delas moveu esse resultado e pergunte o que a mesma alavanca faria no seu contexto.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Tecnologia comercial",
+     "efeito": "Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+     "onde": [
+      {
+       "nome": "HubSpot Sales",
+       "url": "https://blog.hubspot.com/sales"
+      },
+      {
+       "nome": "Salesforce Blog",
+       "url": "https://www.salesforce.com/blog/"
+      }
+     ]
+    },
+    {
+     "tema": "Consumo & juros",
+     "efeito": "Resultado de vendas forte sustenta a tese de consumo resiliente — e recalibra a régua de metas do próximo ciclo.",
+     "onde": [
+      {
+       "nome": "InfoMoney",
+       "url": "https://www.infomoney.com.br"
+      },
+      {
+       "nome": "CNC",
+       "url": "https://portaldocomercio.org.br"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    3,
+    36,
+    66
+   ]
+  },
+  {
+   "id": 107,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -5688,12 +5818,12 @@
    ],
    "rel": [
     81,
-    16,
+    24,
     71
    ]
   },
   {
-   "id": 107,
+   "id": 108,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "Salesforce Blog",
@@ -5782,99 +5912,9 @@
     }
    ],
    "rel": [
-    0,
-    32,
-    61
-   ]
-  },
-  {
-   "id": 108,
-   "cat": "ia_negocios",
-   "catLabel": "Empresas de IA",
-   "fonte": "WEEX",
-   "titulo": "SAP entra em negociações exclusivas para adquirir a startup de IA Pigment",
-   "resumo": "SAP entra em negociações exclusivas para adquirir a startup de IA Pigment WEEX",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclYyQjFwcnZESllDellTQlVNZXJCQzhNZGNlY2djbHlDN09RMnZhd3p5X0J4YXRFaWhlaVJrODBuSHZ4RE91a0VLamZyZFJmRE5lOTlHNEs3WDFHeUVEM041SnVvajhZQkpkTHY2aTFZM1N4MGZGZVllS3VBT0FxT2tCY0VBV0FESFZidUhvakE4c1did1RHSkFoaXlndDBrekM0WDdESm9OMWtwT3ZpZVVHdjVPbmhWSjc2bg?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1797962951000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [
-    "Negócio de IA",
-    "Startups & empreendedorismo",
-    "Mercados"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Por trás da rodada há uma tese de receita: qual cliente paga, por qual dor, com que ticket. Decodificar isso vale mais que o valuation da manchete — é benchmarking de modelo de negócio de graça.",
-    "conexao": "Leia em par com «Haikuri, startup de inventário de vestuário e IA, levanta US$ 309.000…» (Dealroom), nas conexões abaixo: os dois puxam o mesmo fio — negócio de ia. O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Juros & liquidez",
-     "efeito": "O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
-     "onde": [
-      {
-       "nome": "Crunchbase News",
-       "url": "https://news.crunchbase.com"
-      },
-      {
-       "nome": "FRED",
-       "url": "https://fred.stlouisfed.org"
-      }
-     ]
-    },
-    {
-     "tema": "Adoção corporativa",
-     "efeito": "Captação forte vira pressão de venda: essas empresas vão bater na porta dos mesmos clientes que você atende.",
-     "onde": [
-      {
-       "nome": "The Decoder",
-       "url": "https://the-decoder.com"
-      },
-      {
-       "nome": "CB Insights",
-       "url": "https://www.cbinsights.com/research/"
-      }
-     ]
-    },
-    {
-     "tema": "Ciclo de funding",
-     "efeito": "Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
-     "onde": [
-      {
-       "nome": "Crunchbase News",
-       "url": "https://news.crunchbase.com"
-      },
-      {
-       "nome": "Distrito",
-       "url": "https://distrito.me"
-      }
-     ]
-    },
-    {
-     "tema": "Juros",
-     "efeito": "Valuation de tech é o ativo mais sensível à curva de juros.",
-     "onde": [
-      {
-       "nome": "Investing",
-       "url": "https://br.investing.com"
-      },
-      {
-       "nome": "Status Invest",
-       "url": "https://statusinvest.com.br"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    0,
-    109,
-    9
+    15,
+    3,
+    36
    ]
   },
   {
@@ -5949,8 +5989,8 @@
     }
    ],
    "rel": [
-    0,
-    108,
+    15,
+    113,
     83
    ]
   },
@@ -6028,9 +6068,9 @@
     }
    ],
    "rel": [
-    107,
-    7,
-    8
+    108,
+    18,
+    19
    ]
   },
   {
@@ -6058,7 +6098,7 @@
    "digest": {
     "diz": "«Here’s what a chat-based CRM is, what it does for a small team, which tools to know, and prompts you can try today.» — trecho de: Salesforce Blog",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": []
    },
    "leitura": [],
@@ -6093,9 +6133,9 @@
     }
    ],
    "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   },
   {
@@ -6121,19 +6161,111 @@
    "digest": {
     "diz": "«This guide explains what AI call analytics software measures, how to evaluate different options, and five platforms that serve different business needs.» — trecho de: HubSpot Sales",
     "portras": "Resultado comercial que virou notícia carrega um método por trás. Identifique a alavanca — canal, preço, proposta ou tecnologia — e traga a lição para o seu funil.",
-    "conexao": "Dialoga com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   },
   {
    "id": 113,
+   "cat": "ia_negocios",
+   "catLabel": "Empresas de IA",
+   "fonte": "ADVFN",
+   "titulo": "SAP negocia compra da Pigment, startup de IA avaliada em US$ 2,3 bilhões",
+   "resumo": "SAP negocia compra da Pigment, startup de IA avaliada em US$ 2,3 bilhões ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPalJ5UTZxOHFhbEd1WnRCbUhQbnR5NmRORWVDYzh6em50czIwOXZzc1c1WlBLU1BYTmpDdnNvT25XZmgxSjZoZzRwZWZLSEdJdmRRUFBwSWp1d2xCc202UnBRYUhuRlRZTldXLU02aFNFSVBieG5TRzk4bnVFVWFrb0I3RDRRMm5kaWpMbmxtcVFwOFR0M2hEUzdDSG5EeGJsU2xaZQ?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1797938589000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Negócio de IA",
+    "Startups & empreendedorismo",
+    "Fusões & aquisições"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "Siga o dinheiro, não o demo: onde o capital entra em IA hoje é onde o mercado corporativo vai comprar em dois anos. Cada captação dessas revela uma dor que alguém validou com cheque — e um mapa de futuros concorrentes ou parceiros da SeeDs.",
+    "conexao": "Leia em par com «Haikuri, startup de inventário de vestuário e IA, levanta US$ 309.000…» (Dealroom), nas conexões abaixo: os dois puxam o mesmo fio — negócio de ia. O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
+    "numeros": [
+     "US$ 2,3 bilhões"
+    ]
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Juros & liquidez",
+     "efeito": "O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
+     "onde": [
+      {
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
+      },
+      {
+       "nome": "FRED",
+       "url": "https://fred.stlouisfed.org"
+      }
+     ]
+    },
+    {
+     "tema": "Adoção corporativa",
+     "efeito": "Captação forte vira pressão de venda: essas empresas vão bater na porta dos mesmos clientes que você atende.",
+     "onde": [
+      {
+       "nome": "The Decoder",
+       "url": "https://the-decoder.com"
+      },
+      {
+       "nome": "CB Insights",
+       "url": "https://www.cbinsights.com/research/"
+      }
+     ]
+    },
+    {
+     "tema": "Ciclo de funding",
+     "efeito": "Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
+     "onde": [
+      {
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
+      },
+      {
+       "nome": "Distrito",
+       "url": "https://distrito.me"
+      }
+     ]
+    },
+    {
+     "tema": "Consolidação do setor",
+     "efeito": "Onda de M&A comprime margens de quem fica de fora e encarece aquisição de clientes — antecipe de que lado você estará.",
+     "onde": [
+      {
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
+      },
+      {
+       "nome": "Exame Negócios",
+       "url": "https://exame.com/negocios/"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    15,
+    109,
+    83
+   ]
+  },
+  {
+   "id": 114,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "Mashable",
@@ -6227,7 +6359,7 @@
    ]
   },
   {
-   "id": 114,
+   "id": 115,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "AUTOO",
@@ -6246,7 +6378,7 @@
    "digest": {
     "diz": "",
     "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
+    "conexao": "Leia em par com «O crescimento de 60% da receita da nuvem da JFrog adiciona uma nova…» (Yahoo Finance), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
     "numeros": [
      "R$ 4 mil"
     ]
@@ -6283,103 +6415,9 @@
     }
    ],
    "rel": [
-    32,
-    61,
-    65
-   ]
-  },
-  {
-   "id": 115,
-   "cat": "vendas",
-   "catLabel": "Vendas & Growth",
-   "fonte": "Devpolicy Blog from the Development Policy Centre",
-   "titulo": "What Afghanistan’s revenue growth means for fiscal sustainability",
-   "resumo": "What Afghanistan’s revenue growth means for fiscal sustainability Devpolicy Blog from the Development Policy Centre",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUttWUE4THMybnFsSVNwM3hOalU0cFV1TDlJc21udldvTzRaOUVidm9ONllvd3lWMERkdjVjUFJXWXZXekFuQ01TY3RRakZpX1cycmhEVE9qSUxFRWFqekQ0Yy1lVjJ1ZzVzMExIdWdlQ1BfSm82ODA2Tk5FZE5hUW9tMVVnYzBOWkEzYTUwVG0?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1797880720000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "O que o crescimento das receitas do Afeganistão significa para a sustentabilidade fiscal",
-    "resumo": "O que o crescimento das receitas do Afeganistão significa para a sustentabilidade fiscal Devpolicy Blog do Development Policy Center",
-    "diz": "",
-    "leitura": []
-   },
-   "temas": [
-    "Vendas & growth",
-    "Juros & inflação"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Quando um player anuncia recorde de vendas, o mercado inteiro herda o benchmark. Seus clientes vão se perguntar 'por que nós não?' — chegue antes com a resposta e o método.",
-    "conexao": "Leia em par com «O crescimento da receita hoteleira de Fort Worth lidera o país à medida…» (The Business Journals), nas conexões abaixo: os dois puxam o mesmo fio — vendas & growth. Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Tecnologia comercial",
-     "efeito": "Os ganhos de conversão atuais vêm de dado + IA no funil, não de mais gente no time.",
-     "onde": [
-      {
-       "nome": "HubSpot Sales",
-       "url": "https://blog.hubspot.com/sales"
-      },
-      {
-       "nome": "Salesforce Blog",
-       "url": "https://www.salesforce.com/blog/"
-      }
-     ]
-    },
-    {
-     "tema": "Consumo & juros",
-     "efeito": "Resultado de vendas forte sustenta a tese de consumo resiliente — e recalibra a régua de metas do próximo ciclo.",
-     "onde": [
-      {
-       "nome": "InfoMoney",
-       "url": "https://www.infomoney.com.br"
-      },
-      {
-       "nome": "CNC",
-       "url": "https://portaldocomercio.org.br"
-      }
-     ]
-    },
-    {
-     "tema": "Câmbio",
-     "efeito": "Diferencial de juros EUA–Brasil move o dólar, que move custo de nuvem e tecnologia importada.",
-     "onde": [
-      {
-       "nome": "BC · Focus",
-       "url": "https://www.bcb.gov.br/publicacoes/focus"
-      },
-      {
-       "nome": "Investing BRL",
-       "url": "https://br.investing.com/currencies/usd-brl"
-      }
-     ]
-    },
-    {
-     "tema": "Bolsa & crédito",
-     "efeito": "Juros altos comprimem valuation de tech e encarecem capital de giro de PMEs — seus clientes sentem primeiro.",
-     "onde": [
-      {
-       "nome": "InfoMoney",
-       "url": "https://www.infomoney.com.br"
-      },
-      {
-       "nome": "FRED",
-       "url": "https://fred.stlouisfed.org"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    32,
-    61,
-    65
+    3,
+    36,
+    66
    ]
   }
  ]
