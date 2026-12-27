@@ -1,6 +1,6 @@
 {
- "geradoTs": 1798327480868,
- "geradoLabel": "26 de dezembro · 23h24",
+ "geradoTs": 1798346140882,
+ "geradoLabel": "27 de dezembro · 04h35",
  "intervaloHoras": 5,
  "publico": true,
  "ctaUrl": "https://tally.so/r/GxjVGp",
@@ -49,31 +49,36 @@
  "itens": [
   {
    "id": 0,
-   "cat": "politica",
-   "catLabel": "Política",
-   "fonte": "BBC Brasil",
-   "titulo": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
-   "resumo": "O ministro da cultura da Grécia afirma que a descoberta é \"um dos mais belos\" mosaicos da era clássica.",
-   "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/news/976/branded_portuguese/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-   "ts": 1798326726000,
-   "lang": "pt",
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "BBC World",
+   "titulo": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "resumo": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "ts": 1798344753000,
+   "lang": "en",
    "top": false,
-   "pt": null,
+   "pt": {
+    "titulo": "Pessoas mortas por esmagamento no estádio dos Camarões antes do concerto de Tiakola",
+    "resumo": "Várias pessoas morreram durante uma multidão antes de um concerto no estádio em Yaoundé, dizem as autoridades.",
+    "diz": "«Várias pessoas morreram em meio a uma multidão antes de um concerto em um estádio em Camarões, disseram autoridades locais.» — trecho de: BBC World",
+    "leitura": []
+   },
    "temas": [],
    "digest": {
-    "diz": "«O ministério informou que o solo e \"uma camada fina e muito dura de cinzas e sais\" foram cuidadosamente removidos de cerca de metade do mosaico.» — trecho de: BBC Brasil",
-    "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "diz": "«A number of people have died in a crowd crush before a stadium concert in Cameroon, local officials say.» — trecho de: BBC World",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Israel divulga imagens de ataque aéreo mortal no sul da Síria» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    5,
-    11,
-    19
+    1,
+    2,
+    3
    ]
   },
   {
@@ -81,57 +86,393 @@
    "cat": "mundo",
    "catLabel": "Mundo",
    "fonte": "Al Jazeera",
-   "titulo": "How Europe’s security organisation narrowly avoided a breakdown",
-   "resumo": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
-   "ts": 1798326352000,
+   "titulo": "Israel releases footage of deadly airstrike in southern Syria",
+   "resumo": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798344651.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798344651.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798344661000,
    "lang": "en",
    "top": false,
    "pt": {
-    "titulo": "Como a organização de segurança da Europa evitou por pouco um colapso",
-    "resumo": "Um compromisso diplomático de última hora em Viena tirou a OSCE da beira da paralisia institucional.",
-    "diz": "«No âmbito do compromisso, foi anunciado que a Noruega assumiria a presidência em 1 de janeiro de 2027, seguida pelo Azerbaijão em 2028, pela Áustria em 2029 e pela Arménia em 2030.» — trecho de: Al Jazeera",
+    "titulo": "Israel divulga imagens de ataque aéreo mortal no sul da Síria",
+    "resumo": "Os militares de Israel divulgaram imagens no domingo de um ataque aéreo que dizem ter matado um indivíduo no sul da Síria.",
+    "diz": "«Os militares de Israel divulgaram imagens no domingo de um ataque aéreo que dizem ter matado um indivíduo que disparou contra um de seus postos militares no sul da Síria.» — trecho de: Al Jazeera",
     "leitura": []
    },
    "temas": [],
    "digest": {
-    "diz": "«Under the compromise, it was announced that Norway would assume the chairmanship on January 1, 2027, followed by Azerbaijan in 2028, Austria in 2029 and Armenia in 2030.» — trecho de: Al Jazeera",
+    "diz": "«Israel’s military released footage on Sunday of an airstrike it says killed an individual who fired at one of its military posts in southern Syria.» — trecho de: Al Jazeera",
     "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Beirute suspende todos os voos enquanto protestos bloqueiam estradas…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    3,
-    7,
-    10
+    0,
+    2,
+    3
    ]
   },
   {
    "id": 2,
-   "cat": "ia",
-   "catLabel": "Inteligência Artificial",
-   "fonte": "R7",
-   "titulo": "Golpistas usam inteligência artificial para criar falsos anúncios de imóveis para temporada",
-   "resumo": "Golpistas usam inteligência artificial para criar falsos anúncios de imóveis para temporada R7",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYTgtZlY5aVY2eHB6Vy1RSzBnRlR1Y0VOOFNxMGVWQ1BGZDBOVTM4SXhUVjZIcVZpMnY4bHFWOVppTGxITHk2YWQ4d3BtbFk0RERKdm1FN19rbWNnYThuUTBCd0hoU2JoajZPeE1rMzBESVpibHp0TXItZXNSb09ER3p5TzFvMHRlcWw0clNqUFVudW82SWt2cTMteHlaVjZjTXA4blVCX1FXTEd1YVJ5WWZlYmZmQzZJY04xY185MU9xUXZfTXJFdUtZRjBqNk5q?oc=5",
-   "img": "",
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "resumo": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg?resize=1920%2C1440",
+   "ts": 1798343734000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Sérvia vai às eleições presidenciais à sombra de explosões mortais em fábricas",
+    "resumo": "Candidato apoiado por estudantes lidera a corrida presidencial da Sérvia depois que explosões mortais em fábricas interromperam a campanha.",
+    "diz": "«Radomir Saicic, professor de química de 65 anos na Universidade de Belgrado, é amplamente considerado o favorito, apesar da ausência de pesquisas de opinião pré-eleitorais.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Radomir Saicic, a 65-year-old chemistry professor at the University of Belgrade, is widely considered the frontrunner, despite the absence of pre-election opinion polls.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": 3,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "resumo": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798343045000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Manifestantes derrubam cartazes do último filme de Shah Rukh Khan",
+    "resumo": "Os manifestantes derrubaram cartazes do último filme da estrela de Bollywood Shah Rukh Khan, ‘King’, por causa de uma polêmica cena de luta.",
+    "diz": "«Os manifestantes derrubaram cartazes do último filme da estrela de Bollywood Shah Rukh Khan, ‘King’, por causa de uma polêmica cena de luta supostamente envolvendo símbolos sagrados hindus.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Protesters tore down posters of Bollywood star Shah Rukh Khan’s latest film ‘King’, over a controversial fight scene reportedly involving sacred Hindu symbols.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 4,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "resumo": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798341700000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Ataque israelense contra comandante do Hezbollah ameaça trégua “frágil”",
+    "resumo": "Um ataque israelita contra o comandante do Hezbollah, Bilal Abu Issa, ameaça quebrar a frágil trégua do Líbano.",
+    "diz": "«Um ataque israelita contra o comandante do Hezbollah, Bilal Abu Issa, ameaça quebrar a frágil trégua do Líbano.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 5,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "G1 Mundo",
+   "titulo": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
+   "resumo": "Turistas de cruzeiro avistam navio de guerra americano perto da costa de Cuba O presidente de Cuba, Miguel Díaz-Canel, afirmou, neste sábado (26), que seu país não se renderá diante de uma agressão dos Estados Unidos, em meio às crescentes especulações sobre uma possível…",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
+   "img": "https://s2-g1.glbimg.com/YiHGPyKoFBU81xvVyxi-oiO3Un8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/cnazC1TkeDxKwTTAtZ8g/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg",
    "imgAlt": "",
-   "ts": 1798326254000,
+   "ts": 1798341681000,
    "lang": "pt",
    "top": false,
    "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«O presidente Donald Trump afirmou, na quinta-feira, que decidirá \"nas próximas semanas\" sobre uma eventual ação militar na ilha.» — trecho de: G1 Mundo",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 6,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+   "resumo": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
+   "ts": 1798341119000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Israel diz que chefe de gabinete do Hezbollah foi alvo de ataque perto de Beirute",
+    "resumo": "O ataque a Bilal Abu Issa foi “para remover uma ameaça imediata”, dizem os militares israelitas.",
+    "diz": "«Israel afirmou ter como alvo o chefe do Estado-Maior militar do Hezbollah num ataque ao sul de Beirute, o ataque mais próximo da capital libanesa em meses.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Israel has said it targeted Hezbollah’s military chief of staff in a strike south of Beirut, the closest attack to the Lebanese capital in months.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 7,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "G1 Mundo",
+   "titulo": "Tumulto antes de show deixa 9 mortos em Camarões",
+   "resumo": "Espectadores se reúnem no Estádio Militar de Yaoundé, em Camarões, onde ocorreu um tumulto antes do início de um show do rapper francês Tiakola, marcado para 26 de dezembro de 2026. NOUMBISSI MOYO KEVIN AUDRAN / AFP Pelo menos nove pessoas morreram em um tumulto em Camarões…",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-show-mortos-camaroes.ghtml",
+   "img": "https://s2-g1.glbimg.com/P4YtOk1OJaj6Na-pVvIYTuVtUz0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/A/tyA1KUR1GPNRT8S557nw/afp-20261227-e3fj7gk-v1-midres-cameroonmusicdisaster.jpg",
+   "imgAlt": "",
+   "ts": 1798339746000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«São meninas”, afirmou o médico-legista Mogue, do Hospital Central de Yaoundé, à CRTV, durante o noticiário da meia-noite.» — trecho de: G1 Mundo",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 8,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "resumo": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440",
+   "ts": 1798338637000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Poderá a frente oriental do Sudão desencadear um conflito regional mais amplo?",
+    "resumo": "Os confrontos fronteiriços suscitam receios de que a guerra do Sudão possa arrastar a Etiópia e outras potências regionais para um confronto mais amplo.",
+    "diz": "«Uma frente oriental poderia forçar o exército a desviar tropas e recursos, mas as implicações estendem-se muito para além do Sudão.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«An eastern front could force the army to divert troops and resources, but the implications extend well beyond Sudan.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 9,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+   "resumo": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360449710119-1798342514.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360449710119-1798342514.jpg?resize=1920%2C1440",
+   "ts": 1798336424000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Aeroporto de Beirute suspenderá voos enquanto o Hezbollah realiza o protesto mais longo até agora",
+    "resumo": "A companhia aérea nacional do Líbano cancela 36 voos enquanto apoiadores do Hezbollah bloqueiam o acesso ao aeroporto de Beirute.",
+    "diz": "«A Lufthansa da Alemanha, a Swiss International Air Lines e a Qatar Airways já cancelaram voos para Beirute no sábado em meio à interrupção.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Germany’s Lufthansa, Swiss International Air Lines and Qatar Airways already cancelled flights to Beirut on Saturday amid the disruption.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 10,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "Al Jazeera",
+   "titulo": "Clashes erupt at anti-government protests in Israel",
+   "resumo": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798335410.jpg",
+   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798335410.jpg?resize=1920%2C1080&quality=80",
+   "ts": 1798335424000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Conflitos eclodem em protestos antigovernamentais em Israel",
+    "resumo": "Milhares de pessoas juntaram-se a protestos antigovernamentais em Tel Aviv no sábado.",
+    "diz": "«Milhares de pessoas juntaram-se a protestos antigovernamentais em Tel Aviv no sábado, onde eclodiram confrontos entre a polícia e os manifestantes.» — trecho de: Al Jazeera",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«Thousands joined anti-government protests in Tel Aviv on Saturday, where clashes broke out between police and protesters.» — trecho de: Al Jazeera",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 11,
+   "cat": "mundo",
+   "catLabel": "Mundo",
+   "fonte": "BBC World",
+   "titulo": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "resumo": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "ts": 1798332013000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Dezenas de feridos enquanto manifestantes pró-Netanyahu entram em confronto com a polícia israelense",
+    "resumo": "A polícia de choque usa granadas de efeito moral enquanto centenas de manifestantes rompem as barricadas na principal rodovia de Tel Aviv.",
+    "diz": "«Pelo menos 31 policiais israelenses ficaram feridos em novos confrontos com manifestantes antigovernamentais em Tel Aviv, disse a polícia.» — trecho de: BBC World",
+    "leitura": []
+   },
+   "temas": [],
+   "digest": {
+    "diz": "«At least 31 Israeli police officers have been injured in new clashes with anti-government protesters in Tel Aviv, police say.» — trecho de: BBC World",
+    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
+    "conexao": "Dialoga com «Pessoas mortas por esmagamento no estádio dos Camarões antes do…» (BBC World), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": 12,
+   "cat": "ia_negocios",
+   "catLabel": "Empresas de IA",
+   "fonte": "The Motley Fool",
+   "titulo": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
+   "resumo": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzZYVGFfalFpU3VrVGI5S0txNmNVTmdiVVVUZ3FjOWtCS0NVYWVEdzNZNjQ0OTJXRE5uQ19kR2lsZmF6UldHM0EwZl8tYzZQZUtPbTFYTzNULS13ekZoMWRKVzNUOG1ic3hjYXpyZ1VESXIxVGFzRmRQdXM2WEhFUlZXbXBaT3RjZUhlUVhicmNlNjlWWGZrZW5RYlhRbjFTUXFITERWUk1SYk53QWhkVDhTc1dFMWQyeHNmaHRDMA?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798331580000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em 2027. Veja o porquê.",
+    "resumo": "Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em 2027. Veja o porquê. O tolo heterogêneo",
+    "diz": "",
+    "leitura": []
+   },
    "temas": [
     "IA generativa",
-    "Semicondutores"
+    "Negócio de IA",
+    "Mercados"
    ],
    "digest": {
     "diz": "",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -179,62 +520,161 @@
      ]
     },
     {
-     "tema": "Geopolítica Taiwan–EUA–China",
-     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+     "tema": "Juros & liquidez",
+     "efeito": "O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
      "onde": [
       {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
       },
       {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
+       "nome": "FRED",
+       "url": "https://fred.stlouisfed.org"
       }
      ]
     }
    ],
    "rel": [
-    68,
-    83,
-    86
+    36,
+    66,
+    97
    ]
   },
   {
-   "id": 3,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "resumo": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-   "ts": 1798326193000,
-   "lang": "en",
+   "id": 13,
+   "cat": "politica",
+   "catLabel": "Política",
+   "fonte": "G1 Política",
+   "titulo": "Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula",
+   "resumo": "A Justiça Federal em São Paulo determinou que a Empresa Brasil de Comunicação (EBC), vinculada à Secretaria de Comunicação Social da Presidência, preste esclarecimentos, em 72 horas, sobre como será a transmissão da apresentação do cantor Roger Waters na posse do presidente Luiz…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
+   "img": "https://s2-g1.glbimg.com/uPB8PkyJvzs-UnQDGHd_14JL5bs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2018/h/F/7rohfRQgGAWl1G8VN38A/23.jpeg",
+   "imgAlt": "",
+   "ts": 1798330393000,
+   "lang": "pt",
    "top": false,
-   "pt": {
-    "titulo": "Beirute suspende todos os voos enquanto protestos bloqueiam estradas novamente após pausa no Natal",
-    "resumo": "Os viajantes foram forçados a arrastar bagagens a pé em meio ao pior confronto entre o Hezbollah e o governo em anos.",
-    "diz": "«As autoridades de Beirute suspenderam todos os voos no domingo, após o recomeço dos protestos antigovernamentais de apoiadores do Hezbollah, bloqueando novamente as estradas que levam ao aeroporto da cidade.» — trecho de: BBC World",
-    "leitura": []
-   },
+   "pt": null,
    "temas": [],
    "digest": {
-    "diz": "«Beirut authorities suspended all flights on Sunday after anti-government protests by Hezbollah supporters resumed, blocking roads leading to the city's airport again.» — trecho de: BBC World",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "diz": "«Além de Roger Waters, outros artistas já confirmaram participação no festival que será realizado após a solenidade da posse.» — trecho de: G1 Política",
+    "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
+    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    1,
-    7,
-    10
+    15,
+    17,
+    21
    ]
   },
   {
-   "id": 4,
+   "id": 14,
+   "cat": "energia",
+   "catLabel": "Energia & Clima",
+   "fonte": "OilPrice",
+   "titulo": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+   "resumo": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon…",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+   "img": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_ltjuow91kx.jpg",
+   "imgAlt": "",
+   "ts": 1798329600000,
+   "lang": "en",
+   "top": false,
+   "pt": {
+    "titulo": "Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do megacampo de 12 milhões de bpd do Iraque",
+    "resumo": "Enquanto o Iraque pressiona a OPEP+ para aumentar a sua quota para 5,9 milhões de barris por dia (bpd), ao mesmo tempo que prossegue uma meta de capacidade doméstica de longo prazo de 10 milhões de bpd até 2030-2032, Bagdad assinou na semana passada acordos com as grandes empresas norte-americanas ExxonMobil e Chevron para desenvolver, respetivamente, a supergigante Majnoon…",
+    "diz": "«As metas originais de produção de petróleo para o consórcio liderado pela Shell em Majnoon eram uma primeira meta de produção de 175.000 bpd e uma produção de platô de 1,8 milhão de bpd.» — trecho de: OilPrice",
+    "leitura": []
+   },
+   "temas": [
+    "Petróleo & energia"
+   ],
+   "digest": {
+    "diz": "«The original oil production targets for the Shell-led consortium on Majnoon were a first production target of 175,000 bpd and plateau production of 1.8 million bpd.» — trecho de: OilPrice",
+    "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
+    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Clima",
+     "efeito": "Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+     "onde": [
+      {
+       "nome": "NOAA",
+       "url": "https://www.noaa.gov"
+      },
+      {
+       "nome": "Guardian Environment",
+       "url": "https://www.theguardian.com/environment"
+      }
+     ]
+    },
+    {
+     "tema": "Inflação & juros",
+     "efeito": "Petróleo caro pressiona inflação global e adia cortes de juros.",
+     "onde": [
+      {
+       "nome": "OilPrice",
+       "url": "https://oilprice.com"
+      },
+      {
+       "nome": "Trading Economics",
+       "url": "https://tradingeconomics.com"
+      }
+     ]
+    },
+    {
+     "tema": "Data centers de IA",
+     "efeito": "A conta de energia da IA já disputa capacidade de geração em vários países.",
+     "onde": [
+      {
+       "nome": "IEA",
+       "url": "https://www.iea.org/topics/data-centres-and-data-transmission-networks"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    31,
+    55,
+    95
+   ]
+  },
+  {
+   "id": 15,
+   "cat": "politica",
+   "catLabel": "Política",
+   "fonte": "BBC Brasil",
+   "titulo": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
+   "resumo": "O ministro da cultura da Grécia afirma que a descoberta é \"um dos mais belos\" mosaicos da era clássica.",
+   "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
+   "img": "https://ichef.bbci.co.uk/news/976/branded_portuguese/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "imgAlt": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+   "ts": 1798326726000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«O ministério informou que o solo e \"uma camada fina e muito dura de cinzas e sais\" foram cuidadosamente removidos de cerca de metade do mosaico.» — trecho de: BBC Brasil",
+    "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    13,
+    17,
+    21
+   ]
+  },
+  {
+   "id": 16,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -262,13 +702,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    9,
-    25,
-    34
+    20,
+    28,
+    38
    ]
   },
   {
-   "id": 5,
+   "id": 17,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -285,19 +725,19 @@
    "digest": {
     "diz": "«O preso está sendo encaminhado à Delegacia de Polícia Federal em Uberlândia (MG) para os procedimentos de polícia judiciária cabíveis.» — trecho de: G1 Política",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    11,
-    19
+    13,
+    15,
+    21
    ]
   },
   {
-   "id": 6,
+   "id": 18,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -320,47 +760,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    12,
-    24,
-    27
+    22,
+    27,
+    30
    ]
   },
   {
-   "id": 7,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Who are Manchester United’s top five January transfer window targets?",
-   "resumo": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
-   "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T200624Z_647582316_UP1EMCD1JUMZ9_RTRMADP_3_SOCCER-ENGLAND-CRY-MUN-1798314194.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T200624Z_647582316_UP1EMCD1JUMZ9_RTRMADP_3_SOCCER-ENGLAND-CRY-MUN-1798314194.jpg?resize=1920%2C1440",
-   "ts": 1798323597000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Quem são os cinco principais alvos da janela de transferências de janeiro do Manchester United?",
-    "resumo": "O Man Utd está fortemente ligado a Jean-Philippe Matata e Ivan Toney, enquanto Lewis Hall é um alvo de longo prazo.",
-    "diz": "«Al Jazeera Sport avalia os cinco principais alvos que há rumores de que o United está interessado em contratar.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Al Jazeera Sport weighs up the top five targets United are rumoured to be interested in signing.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    10
-   ]
-  },
-  {
-   "id": 8,
+   "id": 19,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "Estadão",
@@ -377,19 +783,19 @@
    "digest": {
     "diz": "",
     "portras": "Movimento relevante no ecossistema de IA. A pergunta útil: isso muda o custo, a velocidade ou o risco de alguma decisão sua nos próximos 90 dias?",
-    "conexao": "Dialoga com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Os hacks de criptografia norte-coreanos são supostamente alimentados…» (TechCrunch AI), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    2,
-    16,
-    36
+    23,
+    40,
+    73
    ]
   },
   {
-   "id": 9,
+   "id": 20,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -412,42 +818,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    25,
-    34
+    16,
+    28,
+    38
    ]
   },
   {
-   "id": 10,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "G1 Mundo",
-   "titulo": "República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
-   "resumo": "Navio de guerra militar dos EUA na costa norte de Cuba em 24 de dezembro de 2026. AFP Photo/ Scott Sanfilippo/ Handout A República Dominicana apreendeu, com apoio dos Estados Unidos, um carregamento de combustível que tinha Cuba como destino, informou o Ministério da Indústria…",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/26/republica-dominicana-apreende-combustivel-destinado-a-cuba-com-apoio-dos-eua.ghtml",
-   "img": "https://s2-g1.glbimg.com/YiHGPyKoFBU81xvVyxi-oiO3Un8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/cnazC1TkeDxKwTTAtZ8g/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg",
-   "imgAlt": "",
-   "ts": 1798322091000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«Cuba enfrenta, desde o início do ano, uma escassez de combustível que afeta a economia e provoca apagões prolongados.» — trecho de: G1 Mundo",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 11,
+   "id": 21,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -466,7 +843,7 @@
    "digest": {
     "diz": "«Por isso, ela decidiu criar a organização SinReglas, que procura impulsionar a Agenda Nacional da Menopausa no México.» — trecho de: BBC Brasil",
     "portras": "O mercado de trabalho é o termômetro social da IA e o termômetro macro do consumo. Demissão em tech sinaliza reorganização de custo — e abre a conversa de produtividade com quem ficou. Emprego fraco antecipa corte de orçamento nos seus clientes.",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Leia em par com «Jovens temem que IA está roubando seus empregos - e estudos mostram que…» (CNN Brasil), nas conexões abaixo: os dois puxam o mesmo fio — mercado de trabalho. Ondas de automação aparecem primeiro em vagas de atendimento, marketing e vendas.",
     "numeros": []
    },
    "leitura": [],
@@ -497,13 +874,13 @@
     }
    ],
    "rel": [
-    0,
-    5,
-    19
+    87,
+    13,
+    15
    ]
   },
   {
-   "id": 12,
+   "id": 22,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -526,115 +903,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    24,
-    27
+    18,
+    27,
+    30
    ]
   },
   {
-   "id": 13,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Halal butchery in France faces online Islamophobic attacks",
-   "resumo": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798321493000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Açougue Halal na França enfrenta ataques islamofóbicos online",
-    "resumo": "Um talho halal em Bordéus, França, tem sido alvo de ataques online anti-muçulmanos.",
-    "diz": "«Um talho halal em Bordéus, França, tem sido alvo de ataques online anti-muçulmanos.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 14,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "resumo": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-   "ts": 1798321090000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "O principal comandante militar do Hezbollah foi alvo de ataque aéreo, diz Israel",
-    "resumo": "Este é o ataque israelita mais significativo ao Hezbollah desde que Gadi Eisenkot se tornou primeiro-ministro no início deste mês.",
-    "diz": "«Os militares israelitas afirmam ter como alvo o principal comandante militar do Hezbollah num ataque aéreo a sul de Beirute.» — trecho de: BBC World",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«The Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.» — trecho de: BBC World",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 15,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-   "resumo": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798321044000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Israel diz que teve como alvo o chefe de gabinete do Hezbollah no Líbano",
-    "resumo": "Israel diz que teve como alvo o chefe de gabinete do Hezbollah no Líbano",
-    "diz": "«O vídeo mostra fumaça e chamas subindo de um prédio de apartamentos depois que Israel disse ter como alvo o chefe do Estado-Maior militar do Hezbollah em um ataque perto da capital do Líbano.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Video shows smoke and flames rising from an apartment building after Israel said it had targeted Hezbollah’s military chief of staff in a strike near Lebanon’s capital.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 16,
+   "id": 23,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -726,112 +1001,13 @@
     }
    ],
    "rel": [
-    36,
-    100,
-    33
+    40,
+    103,
+    12
    ]
   },
   {
-   "id": 17,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Poland and Finland report new Russian military airspace violations",
-   "resumo": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-   "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
-   "ts": 1798320348000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Polónia e Finlândia relatam novas violações do espaço aéreo militar russo",
-    "resumo": "Os últimos incidentes levantam mais preocupações de que a guerra da Rússia na Ucrânia possa se espalhar para os países da OTAN",
-    "diz": "«Enquanto isso, a Finlândia disse ter detectado uma nova suspeita de violação por parte de um avião militar russo.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [
-    "Geopolítica & comércio"
-   ],
-   "digest": {
-    "diz": "«Meanwhile, Finland said it had detected a new suspected violation by a Russian military plane.» — trecho de: Al Jazeera",
-    "portras": "Cada movimento EUA–China reprecifica tecnologia, chips e commodities. Ler o tabuleiro é ler o custo futuro da sua cadeia — e a agenda de risco que vai dominar a mesa do seu cliente no próximo trimestre.",
-    "conexao": "Leia em par com «O regresso energético da Síria ameaça as ambições da Rússia no Médio…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — geopolítica & comércio. Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Commodities",
-     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-     "onde": [
-      {
-       "nome": "Trading Economics",
-       "url": "https://tradingeconomics.com/commodities"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com"
-      }
-     ]
-    },
-    {
-     "tema": "Semicondutores",
-     "efeito": "Restrições de exportação de chips definem quem consegue treinar IA de fronteira.",
-     "onde": [
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      },
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    106,
-    1,
-    3
-   ]
-  },
-  {
-   "id": 18,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Hand signal saves pregnant domestic abuse victim in the UK",
-   "resumo": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798320084.jpg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798320084.jpg?resize=1920%2C1080&quality=80",
-   "ts": 1798320111000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Sinal de mão salva vítima grávida de violência doméstica no Reino Unido",
-    "resumo": "Uma grávida vítima de violência doméstica em Slough, Reino Unido, escapou de seu agressor depois de discretamente fazer um sinal com a mão para um estranho",
-    "diz": "«Uma grávida vítima de violência doméstica em Slough, Reino Unido, escapou do seu agressor depois de emitir discretamente um sinal de socorro internacional a um estranho em 10 de julho de 2026.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing an international distress hand signal to a stranger on 10 July 2026.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 19,
+   "id": 24,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -848,19 +1024,19 @@
    "digest": {
     "diz": "«Sobre Fátima, governadora do Rio Grande do Norte em fim de mandato, Lula afirmou que ela \"teve a grandeza de não disputar o Senado\" neste ano.» — trecho de: BBC Brasil",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 20,
+   "id": 25,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Jornal do Comércio",
@@ -879,7 +1055,7 @@
    "digest": {
     "diz": "",
     "portras": "História de empreendedor é laboratório aberto: modelo de negócio, tração e erro alheio de graça. O exercício útil é extrair o padrão replicável — não a inspiração — e testar uma hipótese dessas na SeeDs ainda este mês.",
-    "conexao": "Leia em par com «FourC Learning lança plataforma que reúne empreendedorismo,…» (Observatório do Terceiro Setor), nas conexões abaixo: os dois puxam o mesmo fio — startups & empreendedorismo. Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
+    "conexao": "Leia em par com «Empreendedorismo criativo transforma hobbies em negócios» (TC Online), nas conexões abaixo: os dois puxam o mesmo fio — startups & empreendedorismo. Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
     "numeros": []
    },
    "leitura": [],
@@ -901,111 +1077,58 @@
    ],
    "rel": [
     26,
-    40,
-    49
+    29,
+    37
    ]
   },
   {
-   "id": 21,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "Al Jazeera",
-   "titulo": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-   "resumo": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg",
-   "imgAlt": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
-   "ts": 1798318048000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "México anuncia apreensão de 1,2 tonelada de cocaína na costa do Pacífico",
-    "resumo": "O governo mexicano intensificou as operações de repressão às drogas à medida que a administração Trump pressiona por uma abordagem militarizada.",
-    "diz": "«O governo mexicano afirma ter apreendido um carregamento de 1,2 toneladas de uma substância semelhante à cocaína numa operação marítima de repressão às drogas no Oceano Pacífico.» — trecho de: Al Jazeera",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«The Mexican government says that it has seized a shipment of 1.2 tonnes of a cocaine-like substance in a maritime drug enforcement operation in the Pacific Ocean.» — trecho de: Al Jazeera",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": [
-     "$16"
-    ]
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 22,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "BBC World",
-   "titulo": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "resumo": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "ts": 1798317916000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Aglomeração de multidões mata 21 pessoas que esperavam por comida e presentes de Natal na Nigéria",
-    "resumo": "O incidente ocorre um dia depois de pelo menos 19 pessoas terem morrido em incidentes semelhantes no sul da Nigéria.",
-    "diz": "«Pelo menos 21 pessoas morreram e várias ficaram feridas numa multidão que se aglomerava na sede do governo estadual no estado de Bauchi, no norte da Nigéria, informou a polícia.» — trecho de: BBC World",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police said.» — trecho de: BBC World",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    1,
-    3,
-    7
-   ]
-  },
-  {
-   "id": 23,
-   "cat": "mundo",
-   "catLabel": "Mundo",
-   "fonte": "G1 Mundo",
-   "titulo": "México relata denúncias de agressão sexual contra duas mulheres detidas nos EUA",
-   "resumo": "Oficial do ICE, o Serviço de Imigração e Algândega dos EUA AP Photo/Julia Demaree Nikhinson Duas mulheres mexicanas teriam sofrido agressões sexuais enquanto eram transferidas sob custódia das autoridades migratórias dos Estados Unidos, segundo denúncias recebidas pelo consulado…",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/26/mexico-relata-denuncias-de-agressao-sexual-contra-duas-mulheres-detidas-nos-eua.ghtml",
-   "img": "https://s2-g1.glbimg.com/FSmgfSvI8FuaJC9f-dZkAQTTvzY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/9/ScMZBNRTSIQsFO0yXoMg/ice.jpg",
+   "id": 26,
+   "cat": "empreendedorismo",
+   "catLabel": "Empreendedorismo",
+   "fonte": "TC Online",
+   "titulo": "Empreendedorismo criativo transforma hobbies em negócios",
+   "resumo": "Empreendedorismo criativo transforma hobbies em negócios TC Online",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXR1U3R3X0lubjMtVWpUaTZFZHZ2V1R1SllUR050cE1PeUs0Q2p5MXFvcnZELWdlSnVmWVlVQ0ZHWm1mYmF1V3hoTEtiMzZUTlRZVnlFMjM5ck1hTWt3eHFwQWV2OWoxTjhfM296d2t2OUtKTzMxa0lDODB6UWw1RkhVWmMzTFdT?oc=5",
+   "img": "",
    "imgAlt": "",
-   "ts": 1798317437000,
+   "ts": 1798317737000,
    "lang": "pt",
    "top": false,
    "pt": null,
-   "temas": [],
+   "temas": [
+    "Startups & empreendedorismo"
+   ],
    "digest": {
-    "diz": "«As denúncias surgem dias depois de a presidente do México, Claudia Sheinbaum , condenar a morte de um mexicano sob custódia de agentes americanos .» — trecho de: G1 Mundo",
-    "portras": "Evento global com efeito em cadeia potencial: câmbio, commodities, supply chain. Qual das três pontas toca o seu negócio primeiro?",
-    "conexao": "Dialoga com «Como a organização de segurança da Europa evitou por pouco um colapso» (Al Jazeera), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "diz": "",
+    "portras": "História de empreendedor é laboratório aberto: modelo de negócio, tração e erro alheio de graça. O exercício útil é extrair o padrão replicável — não a inspiração — e testar uma hipótese dessas na SeeDs ainda este mês.",
+    "conexao": "Leia em par com «Empreendedorismo negro busca ganhar escala no RS» (Jornal do Comércio), nas conexões abaixo: os dois puxam o mesmo fio — startups & empreendedorismo. Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
     "numeros": []
    },
    "leitura": [],
-   "correl": [],
+   "correl": [
+    {
+     "tema": "Ciclo de funding",
+     "efeito": "Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
+     "onde": [
+      {
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
+      },
+      {
+       "nome": "Distrito",
+       "url": "https://distrito.me"
+      }
+     ]
+    }
+   ],
    "rel": [
-    1,
-    3,
-    7
+    25,
+    29,
+    37
    ]
   },
   {
-   "id": 24,
+   "id": 27,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1028,13 +1151,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    27
+    18,
+    22,
+    30
    ]
   },
   {
-   "id": 25,
+   "id": 28,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -1057,13 +1180,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    34
+    16,
+    20,
+    38
    ]
   },
   {
-   "id": 26,
+   "id": 29,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Observatório do Terceiro Setor",
@@ -1103,13 +1226,13 @@
     }
    ],
    "rel": [
-    20,
-    40,
-    49
+    25,
+    26,
+    37
    ]
   },
   {
-   "id": 27,
+   "id": 30,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1135,13 +1258,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    24
+    18,
+    22,
+    27
    ]
   },
   {
-   "id": 28,
+   "id": 31,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -1165,7 +1288,7 @@
    "digest": {
     "diz": "«The Calder Hall nuclear power station at Sellafield closed in 2003, while nuclear fuel reprocessing at the wider Sellafield complex continued until July 2022.» — trecho de: OilPrice",
     "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
-    "conexao": "Leia em par com «7 commodities que poderiam sufocar o boom da energia limpa» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "conexao": "Leia em par com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
     "numeros": []
    },
    "leitura": [],
@@ -1210,13 +1333,13 @@
     }
    ],
    "rel": [
-    51,
-    92,
-    101
+    14,
+    55,
+    95
    ]
   },
   {
-   "id": 29,
+   "id": 32,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1268,13 +1391,13 @@
     }
    ],
    "rel": [
-    30,
-    83,
-    6
+    33,
+    85,
+    18
    ]
   },
   {
-   "id": 30,
+   "id": 33,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1324,13 +1447,13 @@
     }
    ],
    "rel": [
-    29,
-    83,
-    6
+    32,
+    85,
+    18
    ]
   },
   {
-   "id": 31,
+   "id": 34,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1355,13 +1478,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    24
+    18,
+    22,
+    27
    ]
   },
   {
-   "id": 32,
+   "id": 35,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "InfoMoney",
@@ -1384,13 +1507,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    24
+    18,
+    22,
+    27
    ]
   },
   {
-   "id": 33,
+   "id": 36,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -1415,7 +1538,7 @@
    "digest": {
     "diz": "«Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters.» — trecho de: The Decoder",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Não pressione demais o ChatGPT e outros chatbots com conselhos médicos,…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -1478,13 +1601,59 @@
     }
    ],
    "rel": [
-    61,
-    78,
-    94
+    12,
+    66,
+    97
    ]
   },
   {
-   "id": 34,
+   "id": 37,
+   "cat": "empreendedorismo",
+   "catLabel": "Empreendedorismo",
+   "fonte": "Prefeitura de Campo Grande",
+   "titulo": "Campo Grande incentiva empreendedorismo e geração de renda – CGNotícias",
+   "resumo": "Campo Grande incentiva empreendedorismo e geração de renda – CGNotícias Prefeitura de Campo Grande",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa1pKbHl0cHExRWlUbW5vUmxzMkJzaVRUT2VUM1YxaU5zb1ZLV1ljWVhlQVJoM0FUMlpMbnZJTk8zMzJwSXh5azgwVU5aUDg1X0ZvbGNZajQ2Q1Z0RHFEcEpWaHlCX2N6Qm1EZExxUVVFUTBlNy0zV2dmV2JxTDlGVFEtbk54Wm85TzJoZHRhV1RGaVEyVDBvM3RTS3ZYX0w5dnlJcl95RE16a1JDT19TUDln?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798311780000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Startups & empreendedorismo"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "História de empreendedor é laboratório aberto: modelo de negócio, tração e erro alheio de graça. O exercício útil é extrair o padrão replicável — não a inspiração — e testar uma hipótese dessas na SeeDs ainda este mês.",
+    "conexao": "Leia em par com «Empreendedorismo negro busca ganhar escala no RS» (Jornal do Comércio), nas conexões abaixo: os dois puxam o mesmo fio — startups & empreendedorismo. Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Ciclo de funding",
+     "efeito": "Funding aquecido significa concorrência subsidiada; ciclo seco significa consolidação e clientes órfãos de fornecedor — dois cenários, duas jogadas comerciais.",
+     "onde": [
+      {
+       "nome": "Crunchbase News",
+       "url": "https://news.crunchbase.com"
+      },
+      {
+       "nome": "Distrito",
+       "url": "https://distrito.me"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    25,
+    26,
+    29
+   ]
+  },
+  {
+   "id": 38,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -1503,7 +1672,7 @@
    "digest": {
     "diz": "«Essas são as 7 melhores recompilações de jogos feitas em 2026: 7.» — trecho de: Canaltech",
     "portras": "Bolsa é expectativa condensada: o preço de hoje é a aposta sobre o lucro de amanhã. Setor em alta indica onde haverá orçamento; setor em queda, onde haverá pressão por eficiência — são dois discursos de venda diferentes, escolha o certo.",
-    "conexao": "Leia em par com «A demanda por gás após 2027 depende se a IA se pagará» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
     "numeros": []
    },
    "leitura": [],
@@ -1524,13 +1693,13 @@
     }
    ],
    "rel": [
+    12,
     110,
-    4,
-    9
+    16
    ]
   },
   {
-   "id": 35,
+   "id": 39,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "Portal ABC do ABC",
@@ -1587,13 +1756,13 @@
     }
    ],
    "rel": [
-    93,
     96,
-    102
+    99,
+    105
    ]
   },
   {
-   "id": 36,
+   "id": 40,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -1681,13 +1850,13 @@
     }
    ],
    "rel": [
-    16,
-    100,
-    33
+    23,
+    103,
+    12
    ]
   },
   {
-   "id": 37,
+   "id": 41,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "BBC Business",
@@ -1751,13 +1920,13 @@
     }
    ],
    "rel": [
-    35,
-    85,
-    93
+    39,
+    88,
+    96
    ]
   },
   {
-   "id": 38,
+   "id": 42,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -1780,73 +1949,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    41,
-    42,
-    44
+    45,
+    46,
+    48
    ]
   },
   {
-   "id": 39,
-   "cat": "tecnologia",
-   "catLabel": "Tecnologia",
-   "fonte": "Canaltech",
-   "titulo": "7 coisas acessíveis uma casa comum em inteligente sem reforma",
-   "resumo": "7 coisas acessíveis uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos simples, é possível controlar lâmpadas pelo celular, ligar eletrodomésticos à distância ou acompanhar o que acontece em…",
-   "link": "https://canaltech.com.br/casa-conectada/7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma/",
-   "img": "https://tl.ctcdn.com.br/bYDjrMxliw-RpWUxH8pWkwgUu7E=/1200x675/smart/filters:format(webp):quality(85)/9a09ca8f-4c76-43c4-9667-9d32ca645f2e.jpeg",
-   "imgAlt": "",
-   "ts": 1798308000000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [
-    "Semicondutores"
-   ],
-   "digest": {
-    "diz": "«Veja sete aparelhos que ajudam a dar os primeiros passos em uma casa inteligente sem precisar de reforma: 1.» — trecho de: Canaltech",
-    "portras": "Capex em chips e data centers é o indicador antecedente mais honesto do ciclo de IA. Investimento acelerando significa demanda por soluções digitais chegando — prepare o pipeline antes.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Geopolítica Taiwan–EUA–China",
-     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
-     "onde": [
-      {
-       "nome": "Reuters Tech",
-       "url": "https://www.reuters.com/technology/"
-      },
-      {
-       "nome": "CSIS",
-       "url": "https://www.csis.org"
-      }
-     ]
-    },
-    {
-     "tema": "Energia",
-     "efeito": "Data centers de IA disputam eletricidade com indústria e consumo — energia vira variável de custo de IA.",
-     "onde": [
-      {
-       "nome": "IEA",
-       "url": "https://www.iea.org"
-      },
-      {
-       "nome": "OilPrice",
-       "url": "https://oilprice.com"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    2,
-    68,
-    83
-   ]
-  },
-  {
-   "id": 40,
+   "id": 43,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Bom Dia SC",
@@ -1886,13 +1995,73 @@
     }
    ],
    "rel": [
-    20,
+    25,
     26,
-    49
+    29
    ]
   },
   {
-   "id": 41,
+   "id": 44,
+   "cat": "tecnologia",
+   "catLabel": "Tecnologia",
+   "fonte": "Canaltech",
+   "titulo": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma",
+   "resumo": "7 coisas acessíveis para transformar uma casa comum em inteligente sem reforma Transformar uma casa comum em inteligente pode ser mais fácil do que parece. Com alguns aparelhos simples, é possível controlar lâmpadas pelo celular, ligar eletrodomésticos à distância ou acompanhar…",
+   "link": "https://canaltech.com.br/casa-conectada/7-coisas-acessiveis-uma-casa-comum-em-inteligente-sem-reforma/",
+   "img": "https://tl.ctcdn.com.br/bYDjrMxliw-RpWUxH8pWkwgUu7E=/1200x675/smart/filters:format(webp):quality(85)/9a09ca8f-4c76-43c4-9667-9d32ca645f2e.jpeg",
+   "imgAlt": "",
+   "ts": 1798308000000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Semicondutores"
+   ],
+   "digest": {
+    "diz": "«Transformar uma casa comum em inteligente pode ser mais fácil do que parece.» — trecho de: Canaltech",
+    "portras": "Capex em chips e data centers é o indicador antecedente mais honesto do ciclo de IA. Investimento acelerando significa demanda por soluções digitais chegando — prepare o pipeline antes.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Geopolítica Taiwan–EUA–China",
+     "efeito": "Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+     "onde": [
+      {
+       "nome": "Reuters Tech",
+       "url": "https://www.reuters.com/technology/"
+      },
+      {
+       "nome": "CSIS",
+       "url": "https://www.csis.org"
+      }
+     ]
+    },
+    {
+     "tema": "Energia",
+     "efeito": "Data centers de IA disputam eletricidade com indústria e consumo — energia vira variável de custo de IA.",
+     "onde": [
+      {
+       "nome": "IEA",
+       "url": "https://www.iea.org"
+      },
+      {
+       "nome": "OilPrice",
+       "url": "https://oilprice.com"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    73,
+    85,
+    89
+   ]
+  },
+  {
+   "id": 45,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -1915,13 +2084,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    38,
     42,
-    44
+    46,
+    48
    ]
   },
   {
-   "id": 42,
+   "id": 46,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -1944,13 +2113,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    38,
-    41,
-    44
+    42,
+    45,
+    48
    ]
   },
   {
-   "id": 43,
+   "id": 47,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -1978,13 +2147,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    25
+    16,
+    20,
+    28
    ]
   },
   {
-   "id": 44,
+   "id": 48,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2009,13 +2178,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    38,
-    41,
-    42
+    42,
+    45,
+    46
    ]
   },
   {
-   "id": 45,
+   "id": 49,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Canaltech",
@@ -2034,7 +2203,7 @@
    "digest": {
     "diz": "«Se 2025 foi marcado pela popularização da inteligência artificial, 2026 ficou conhecido pelo avanço dos agentes de IA .» — trecho de: Canaltech",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -2083,13 +2252,13 @@
     }
    ],
    "rel": [
-    2,
-    16,
-    33
+    12,
+    23,
+    36
    ]
   },
   {
-   "id": 46,
+   "id": 50,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2115,13 +2284,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    38,
-    41,
-    42
+    42,
+    45,
+    46
    ]
   },
   {
-   "id": 47,
+   "id": 51,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2161,13 +2330,13 @@
     }
    ],
    "rel": [
-    59,
-    69,
-    38
+    64,
+    74,
+    42
    ]
   },
   {
-   "id": 48,
+   "id": 52,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -2184,19 +2353,19 @@
    "digest": {
     "diz": "«A minha querida Fátima Bezerra, governadora do Rio Grande do Norte, será a ministra do Ministério das Mulheres\", disse Lula durante uma live.» — trecho de: G1 Política",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 49,
+   "id": 53,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "TechCrunch Startups",
@@ -2243,47 +2412,47 @@
     }
    ],
    "rel": [
-    20,
+    25,
     26,
-    40
+    29
    ]
   },
   {
-   "id": 50,
-   "cat": "tecnologia",
-   "catLabel": "Tecnologia",
-   "fonte": "Canaltech",
-   "titulo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas",
-   "resumo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas O preço de uma peça feita em impressora 3D vai muito além do filamento. Para estimar o custo real, também é preciso considerar energia elétrica, tempo de máquina, manutenção e depreciação do equipamento. Existe outro…",
-   "link": "https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/",
-   "img": "https://tl.ctcdn.com.br/LZbEBPqcaTp4ZAtHVdFc_raAkFE=/1200x675/smart/filters:format(webp):quality(85)/63dc3f1d-92f5-416d-b510-c4552e2e26bd.jpg",
+   "id": 54,
+   "cat": "negocios",
+   "catLabel": "Negócios & Estratégia",
+   "fonte": "Fast Company",
+   "titulo": "The case for embracing boredom this holiday season",
+   "resumo": "Below, Maartje Willems and Lona Aalders share five key insights from their new book, How to Be Bored: The Dutch Art of Living Well by Doing Absolutely Nothing . Willems is a Dutch freelance journalist who contributes to the public radio program Never Sleep Again . Aalders is a…",
+   "link": "https://www.fastcompany.com/91662758/doing-absolutely-nothing-holiday-season",
+   "img": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91662758-do-nothing-to-restore-yourself.jpg",
    "imgAlt": "",
    "ts": 1798300800000,
-   "lang": "pt",
+   "lang": "en",
    "top": false,
-   "pt": null,
+   "pt": {
+    "titulo": "O caso para abraçar o tédio nesta temporada de férias",
+    "resumo": "Abaixo, Maartje Willems e Lona Aalders compartilham cinco insights principais de seu novo livro, How to Be Bored: The Dutch Art of Living Well by Doing Absolutely Nothing. Willems é um jornalista freelance holandês que contribui para o programa de rádio pública Never Sleep Again. Aalders é um…",
+    "diz": "",
+    "leitura": []
+   },
    "temas": [],
    "digest": {
-    "diz": "«Por isso, ignorar esse fator pode dar uma impressão equivocada de que produzir qualquer peça custa apenas o valor do plástico.» — trecho de: Canaltech",
-    "portras": "Tecnologia nova vira expectativa de cliente em ciclos cada vez mais curtos. O que essa novidade torna obsoleto no seu discurso atual?",
-    "conexao": "Dialoga com «TV TCL de 85 polegadas: quanto vale pagar no fim do ano?» (Canaltech), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": [
-     "R$ 2.799",
-     "R$ 115",
-     "R$ 0,115",
-     "R$ 6,35,"
-    ]
+    "diz": "",
+    "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
+    "conexao": "Dialoga com «Israel diz ter mirado comandante do Hezbollah em ataque aéreo perto de…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    25
+    42,
+    45,
+    46
    ]
   },
   {
-   "id": 51,
+   "id": 55,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -2307,7 +2476,7 @@
    "digest": {
     "diz": "«These seven commodities, most of them under the radar and one hiding in plain sight, already quietly dictate global geopolitics in more ways than one.» — trecho de: OilPrice",
     "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
-    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "conexao": "Leia em par com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
     "numeros": [
      "$173 trillion"
     ]
@@ -2354,13 +2523,47 @@
     }
    ],
    "rel": [
-    28,
-    92,
-    101
+    14,
+    31,
+    95
    ]
   },
   {
-   "id": 52,
+   "id": 56,
+   "cat": "tecnologia",
+   "catLabel": "Tecnologia",
+   "fonte": "Canaltech",
+   "titulo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas",
+   "resumo": "Quanto custa imprimir uma peça em 3D? Fizemos as contas O preço de uma peça feita em impressora 3D vai muito além do filamento. Para estimar o custo real, também é preciso considerar energia elétrica, tempo de máquina, manutenção e depreciação do equipamento. Existe outro…",
+   "link": "https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/",
+   "img": "https://tl.ctcdn.com.br/LZbEBPqcaTp4ZAtHVdFc_raAkFE=/1200x675/smart/filters:format(webp):quality(85)/63dc3f1d-92f5-416d-b510-c4552e2e26bd.jpg",
+   "imgAlt": "",
+   "ts": 1798300800000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [],
+   "digest": {
+    "diz": "«Por isso, ignorar esse fator pode dar uma impressão equivocada de que produzir qualquer peça custa apenas o valor do plástico.» — trecho de: Canaltech",
+    "portras": "Tecnologia nova vira expectativa de cliente em ciclos cada vez mais curtos. O que essa novidade torna obsoleto no seu discurso atual?",
+    "conexao": "Dialoga com «TV TCL de 85 polegadas: quanto vale pagar no fim do ano?» (Canaltech), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "numeros": [
+     "R$ 2.799",
+     "R$ 115",
+     "R$ 0,115",
+     "R$ 6,35,"
+    ]
+   },
+   "leitura": [],
+   "correl": [],
+   "rel": [
+    16,
+    20,
+    28
+   ]
+  },
+  {
+   "id": 57,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -2377,19 +2580,19 @@
    "digest": {
     "diz": "«Confira abaixo 11 das imagens mais notáveis do mundo natural em 2026, selecionadas pelos editores da BBC.» — trecho de: BBC Brasil",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 53,
+   "id": 58,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -2406,19 +2609,19 @@
    "digest": {
     "diz": "«O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro.» — trecho de: G1 Política",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 54,
+   "id": 59,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2483,13 +2686,13 @@
     }
    ],
    "rel": [
-    73,
-    74,
-    65
+    78,
+    79,
+    70
    ]
   },
   {
-   "id": 55,
+   "id": 60,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "TechCrunch Startups",
@@ -2575,13 +2778,13 @@
     }
    ],
    "rel": [
-    20,
+    25,
     26,
-    40
+    29
    ]
   },
   {
-   "id": 56,
+   "id": 61,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Exame",
@@ -2601,7 +2804,7 @@
    "digest": {
     "diz": "«Na sexta-feira, 17 de novembro de 2023, Sam Altman começou o dia como CEO da OpenAI .» — trecho de: Exame",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Os hacks de criptografia norte-coreanos são supostamente alimentados…» (TechCrunch AI), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -2664,13 +2867,13 @@
     }
    ],
    "rel": [
-    16,
-    33,
+    12,
+    23,
     36
    ]
   },
   {
-   "id": 57,
+   "id": 62,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -2687,19 +2890,19 @@
    "digest": {
     "diz": "«Mas alguns sintomas que as pessoas atribuem à ressaca podem, na verdade, ser causados por intolerância ou alergia ao álcool.» — trecho de: BBC Brasil",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 58,
+   "id": 63,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -2718,7 +2921,7 @@
    "digest": {
     "diz": "«Ao comentar a tragédia, Lula defendeu a fiscalização de instituições de longa permanência para idosos em todo o país .» — trecho de: G1 Política",
     "portras": "Por trás do número de inflação está o custo de esperar. Em aperto monetário, venda ROI de curto prazo; em afrouxamento, venda transformação. A notícia macro é insumo direto de discurso comercial.",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
@@ -2767,13 +2970,13 @@
     }
    ],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 59,
+   "id": 64,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "G1 Economia",
@@ -2813,13 +3016,13 @@
     }
    ],
    "rel": [
-    47,
-    69,
-    6
+    51,
+    74,
+    18
    ]
   },
   {
-   "id": 60,
+   "id": 65,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
@@ -2847,13 +3050,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    20,
+    25,
     26,
-    40
+    29
    ]
   },
   {
-   "id": 61,
+   "id": 66,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -2878,7 +3081,7 @@
    "digest": {
     "diz": "«OpenAI even offers a dedicated health service called \" ChatGPT Health .\" But how well does that advice hold up over a longer conversation?» — trecho de: The Decoder",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -2941,13 +3144,13 @@
     }
    ],
    "rel": [
-    33,
-    78,
-    94
+    12,
+    36,
+    97
    ]
   },
   {
-   "id": 62,
+   "id": 67,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "The Verge",
@@ -2975,13 +3178,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    25
+    16,
+    20,
+    28
    ]
   },
   {
-   "id": 63,
+   "id": 68,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Globo",
@@ -3021,13 +3224,13 @@
     }
    ],
    "rel": [
-    20,
+    25,
     26,
-    40
+    29
    ]
   },
   {
-   "id": 64,
+   "id": 69,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "The Verge",
@@ -3055,13 +3258,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    25
+    16,
+    20,
+    28
    ]
   },
   {
-   "id": 65,
+   "id": 70,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Wired",
@@ -3118,13 +3321,13 @@
     }
    ],
    "rel": [
-    54,
-    73,
-    74
+    59,
+    78,
+    79
    ]
   },
   {
-   "id": 66,
+   "id": 71,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -3146,19 +3349,19 @@
    "digest": {
     "diz": "«A study published in Nature estimates that more than 100,000 appeared in 2025 alone, and peer review is failing to catch many of them.» — trecho de: The Decoder",
     "portras": "Movimento de negócio no ecossistema de IA. Decodifique: isso cria fornecedor, concorrente ou benchmark para a SeeDs — e o que muda no seu pitch?",
-    "conexao": "Dialoga com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    33,
-    61,
-    72
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 67,
+   "id": 72,
    "cat": "tecnologia",
    "catLabel": "Tecnologia",
    "fonte": "Wired",
@@ -3186,13 +3389,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    4,
-    9,
-    25
+    16,
+    20,
+    28
    ]
   },
   {
-   "id": 68,
+   "id": 73,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "G1",
@@ -3213,7 +3416,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Inteligência artificial pode agravar crise do clima, em vez de ajudar a…» (Folha de S.Paulo), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -3276,13 +3479,13 @@
     }
    ],
    "rel": [
-    2,
-    83,
-    86
+    85,
+    89,
+    91
    ]
   },
   {
-   "id": 69,
+   "id": 74,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "G1 Política",
@@ -3327,13 +3530,13 @@
     }
    ],
    "rel": [
-    47,
-    59,
-    0
+    51,
+    64,
+    13
    ]
   },
   {
-   "id": 70,
+   "id": 75,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -3363,13 +3566,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    38,
-    41,
-    42
+    42,
+    45,
+    46
    ]
   },
   {
-   "id": 71,
+   "id": 76,
    "cat": "politica",
    "catLabel": "Política",
    "fonte": "BBC Brasil",
@@ -3386,19 +3589,19 @@
    "digest": {
     "diz": "«As informações foram dadas à BBC News Brasil por Cassiano Bremm, perito-superintendente regional da Polícia Científica em Florianópolis.» — trecho de: BBC Brasil",
     "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Justiça manda EBC informar como será a transmissão do show de Roger…» (G1 Política), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": []
    },
    "leitura": [],
    "correl": [],
    "rel": [
-    0,
-    5,
-    11
+    13,
+    15,
+    17
    ]
   },
   {
-   "id": 72,
+   "id": 77,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -3420,7 +3623,7 @@
    "digest": {
     "diz": "«Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long.» — trecho de: The Decoder",
     "portras": "Movimento de negócio no ecossistema de IA. Decodifique: isso cria fornecedor, concorrente ou benchmark para a SeeDs — e o que muda no seu pitch?",
-    "conexao": "Dialoga com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "$5"
     ]
@@ -3428,13 +3631,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    33,
-    61,
+    12,
+    36,
     66
    ]
   },
   {
-   "id": 73,
+   "id": 78,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -3489,13 +3692,13 @@
     }
    ],
    "rel": [
-    54,
-    74,
-    65
+    59,
+    79,
+    70
    ]
   },
   {
-   "id": 74,
+   "id": 79,
    "cat": "negocios",
    "catLabel": "Negócios & Estratégia",
    "fonte": "Fast Company",
@@ -3565,47 +3768,13 @@
     }
    ],
    "rel": [
-    54,
-    73,
-    20
+    59,
+    78,
+    25
    ]
   },
   {
-   "id": 75,
-   "cat": "negocios",
-   "catLabel": "Negócios & Estratégia",
-   "fonte": "Fast Company",
-   "titulo": "How to stop being an NPC at work",
-   "resumo": "Do you ever feel stuck on autopilot at work? Like you’re living Groundhog Day and someone somewhere up above is calling the shots? You might be an office NPC. The video game term for a “non-playable character” (NPC) has entered the cultural lexicon as an insult for those lacking…",
-   "link": "https://www.fastcompany.com/91662596/how-to-stop-being-an-npc-at-work",
-   "img": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91662596-how-to-stop-being-an-npc-at-work.jpg",
-   "imgAlt": "",
-   "ts": 1798279200000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Como deixar de ser um NPC no trabalho",
-    "resumo": "Você já se sentiu preso no piloto automático no trabalho? Como se você estivesse vivendo o Dia da Marmota e alguém em algum lugar lá em cima estivesse dando as ordens? Você pode ser um NPC de escritório. O termo videogame para um “personagem não jogável” (NPC) entrou no léxico cultural como um insulto para aqueles que não têm…",
-    "diz": "",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "",
-    "portras": "Prática de gestão testada por quem está à frente. Destile uma ideia aplicável à SeeDs ou à sua operação comercial ainda esta semana.",
-    "conexao": "Dialoga com «Israel diz ter mirado comandante do Hezbollah em ataque aéreo perto de…» (Exame), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    38,
-    41,
-    42
-   ]
-  },
-  {
-   "id": 76,
+   "id": 80,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "BBC Business",
@@ -3633,13 +3802,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    24
+    18,
+    22,
+    27
    ]
   },
   {
-   "id": 77,
+   "id": 81,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -3663,7 +3832,7 @@
    "digest": {
     "diz": "«Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use.» — trecho de: The Decoder",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "$0.07",
      "$0.281"
@@ -3715,107 +3884,13 @@
     }
    ],
    "rel": [
-    33,
-    61,
-    78
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 78,
-   "cat": "ia_negocios",
-   "catLabel": "Empresas de IA",
-   "fonte": "Nasdaq",
-   "titulo": "Where Will Anthropic Stock Be in 5 Years?",
-   "resumo": "Where Will Anthropic Stock Be in 5 Years? Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IWmlRX1lqSG9rMmhpWU1uSkJGYlNVT0VvcEJpZ2NOMmRVTDdTRER3N0w5QW0wY3VQY2piaTRrVGlJSDhYLWdxQ3JEWGJOeWpsTExUQTU1ZXFFRmJ4M2Y4TzlDNHlXWUQwRDZHX0lUZ2FZTnA3XzB5RmhPTQ?oc=5",
-   "img": "",
-   "imgAlt": "",
-   "ts": 1798277940000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Onde estará o estoque antrópico daqui a 5 anos?",
-    "resumo": "Onde estará o estoque antrópico daqui a 5 anos? Nasdaq",
-    "diz": "",
-    "leitura": []
-   },
-   "temas": [
-    "IA generativa",
-    "Negócio de IA"
-   ],
-   "digest": {
-    "diz": "",
-    "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Semicondutores & data centers",
-     "efeito": "Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
-     "onde": [
-      {
-       "nome": "SemiAnalysis",
-       "url": "https://semianalysis.com"
-      },
-      {
-       "nome": "TechCrunch AI",
-       "url": "https://techcrunch.com/category/artificial-intelligence/"
-      }
-     ]
-    },
-    {
-     "tema": "Mercado de trabalho",
-     "efeito": "Funções comerciais e de atendimento são redesenhadas antes das demais — vagas e demissões em tech contam essa história primeiro.",
-     "onde": [
-      {
-       "nome": "LinkedIn Economic Graph",
-       "url": "https://economicgraph.linkedin.com"
-      },
-      {
-       "nome": "Layoffs.fyi",
-       "url": "https://layoffs.fyi"
-      }
-     ]
-    },
-    {
-     "tema": "Regulação de IA",
-     "efeito": "AI Act na Europa e PL 2338 no Brasil definem o custo de compliance de quem vende IA.",
-     "onde": [
-      {
-       "nome": "MIT Tech Review",
-       "url": "https://www.technologyreview.com"
-      },
-      {
-       "nome": "Senado · PL 2338",
-       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233"
-      }
-     ]
-    },
-    {
-     "tema": "Juros & liquidez",
-     "efeito": "O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
-     "onde": [
-      {
-       "nome": "Crunchbase News",
-       "url": "https://news.crunchbase.com"
-      },
-      {
-       "nome": "FRED",
-       "url": "https://fred.stlouisfed.org"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    33,
-    61,
-    94
-   ]
-  },
-  {
-   "id": 79,
+   "id": 82,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -3839,7 +3914,7 @@
    "digest": {
     "diz": "«Claude Opus 5.6 has been quietly altering training data at Anthropic, too.» — trecho de: The Decoder",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -3888,42 +3963,13 @@
     }
    ],
    "rel": [
-    33,
-    61,
-    77
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 80,
-   "cat": "politica",
-   "catLabel": "Política",
-   "fonte": "BBC Brasil",
-   "titulo": "O que acontece no cérebro quando um dependente em apostas para de jogar: 'Eu suava, passava mal'",
-   "resumo": "Interromper as apostas pode provocar ansiedade, irritabilidade e dificuldade de sentir prazer em atividades cotidianas; especialistas explicam como o cérebro se readapta e por que o processo pode levar meses",
-   "link": "https://www.bbc.com/portuguese/articles/cm1wrnj44jx8o?at_medium=RSS&at_campaign=rss",
-   "img": "https://ichef.bbci.co.uk/news/976/branded_portuguese/67bf/live/a308c2b0-e382-11f1-b879-03485a55c082.png",
-   "imgAlt": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/67bf/live/a308c2b0-e382-11f1-b879-03485a55c082.png",
-   "ts": 1798277664000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«No primeiro mês sem apostar , o técnico em radiologia Gustavo* (nome fictício), de 45 anos, sentia uma vontade intensa de voltar a jogar.» — trecho de: BBC Brasil",
-    "portras": "Decisão política redesenha regras e orçamentos. Quem ganha mandato ou verba com isso — e o que essa pessoa vai precisar comprar?",
-    "conexao": "Dialoga com «O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou…» (BBC Brasil), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    0,
-    5,
-    11
-   ]
-  },
-  {
-   "id": 81,
+   "id": 83,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -3947,7 +3993,7 @@
    "digest": {
     "diz": "«An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.» — trecho de: The Decoder",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "$0.35",
      "$0.42,",
@@ -4001,13 +4047,13 @@
     }
    ],
    "rel": [
-    33,
-    61,
-    77
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 82,
+   "id": 84,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Decoder",
@@ -4031,7 +4077,7 @@
    "digest": {
     "diz": "«AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch.» — trecho de: The Decoder",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "$580",
      "$38."
@@ -4083,13 +4129,13 @@
     }
    ],
    "rel": [
-    33,
-    61,
-    77
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 83,
+   "id": 85,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "Folha de S.Paulo",
@@ -4110,7 +4156,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -4173,13 +4219,13 @@
     }
    ],
    "rel": [
-    2,
-    68,
-    86
+    73,
+    89,
+    91
    ]
   },
   {
-   "id": 84,
+   "id": 86,
    "cat": "economia",
    "catLabel": "Economia",
    "fonte": "G1 Economia",
@@ -4202,13 +4248,69 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    6,
-    12,
-    24
+    18,
+    22,
+    27
    ]
   },
   {
-   "id": 85,
+   "id": 87,
+   "cat": "ia",
+   "catLabel": "Inteligência Artificial",
+   "fonte": "CNN Brasil",
+   "titulo": "Jovens temem que IA está roubando seus empregos - e estudos mostram que eles têm razão",
+   "resumo": "Jovens temem que IA está roubando seus empregos - e estudos mostram que eles têm razão CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd1FjcXBNVEx1U3VmcVhnLWFKbDI3d200Uzd4TDY5RWxIWGNMZ0VPZlpXRmp1RklwTXdaaTJNeDAwTFY2Y1lMM2RDVGxxNmE2WlVhQkppcVFRU0RsNUY1QmVlLVY4YXhSY1ZPbW5rRm1HN3dBWXRKUFVPc0JLSEZvRWJ3SmZxeEozZmhEOEZhU2V1andrZHpTVVh3amlDTktDMFVIS1F3QktFdVpFUWItLUhaZzhSVjdWZkU3R0o0M0RPT0xNM3hfLXl2cmF2M01ENWxCWUdkUW8xMWlKckxxTXdtcnYyZ3c4?oc=5",
+   "img": "",
+   "imgAlt": "",
+   "ts": 1798269037000,
+   "lang": "pt",
+   "top": false,
+   "pt": null,
+   "temas": [
+    "Mercado de trabalho"
+   ],
+   "digest": {
+    "diz": "",
+    "portras": "O mercado de trabalho é o termômetro social da IA e o termômetro macro do consumo. Demissão em tech sinaliza reorganização de custo — e abre a conversa de produtividade com quem ficou. Emprego fraco antecipa corte de orçamento nos seus clientes.",
+    "conexao": "Leia em par com «Como a menopausa expulsa mulheres de seus empregos no auge da carreira:…» (BBC Brasil), nas conexões abaixo: os dois puxam o mesmo fio — mercado de trabalho. Ondas de automação aparecem primeiro em vagas de atendimento, marketing e vendas.",
+    "numeros": []
+   },
+   "leitura": [],
+   "correl": [
+    {
+     "tema": "Adoção de IA",
+     "efeito": "Ondas de automação aparecem primeiro em vagas de atendimento, marketing e vendas.",
+     "onde": [
+      {
+       "nome": "Layoffs.fyi",
+       "url": "https://layoffs.fyi"
+      },
+      {
+       "nome": "LinkedIn Economic Graph",
+       "url": "https://economicgraph.linkedin.com"
+      }
+     ]
+    },
+    {
+     "tema": "Consumo & juros",
+     "efeito": "Payroll forte nos EUA adia corte de juros — e mexe com câmbio e bolsa no Brasil.",
+     "onde": [
+      {
+       "nome": "FRED",
+       "url": "https://fred.stlouisfed.org"
+      }
+     ]
+    }
+   ],
+   "rel": [
+    21,
+    19,
+    23
+   ]
+  },
+  {
+   "id": 88,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
@@ -4233,7 +4335,7 @@
    "digest": {
     "diz": "«On December 14, OpenAI confirmed that ChatGPT Dots are available worldwide on Plus, Pro and all Business plans.» — trecho de: Entrepreneur",
     "portras": "Crescimento de vendas raramente é sorte: por trás há uma alavanca — canal, preço, proposta ou tecnologia. Identifique qual delas moveu esse resultado e pergunte o que a mesma alavanca faria no seu contexto.",
-    "conexao": "Leia em par com «A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo…» (Nasdaq), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -4296,13 +4398,13 @@
     }
    ],
    "rel": [
-    94,
     97,
+    100,
     115
    ]
   },
   {
-   "id": 86,
+   "id": 89,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "Campo Grande News",
@@ -4322,7 +4424,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -4385,13 +4487,13 @@
     }
    ],
    "rel": [
-    2,
-    68,
-    83
+    73,
+    85,
+    91
    ]
   },
   {
-   "id": 87,
+   "id": 90,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "TechCrunch Startups",
@@ -4441,13 +4543,13 @@
     }
    ],
    "rel": [
-    20,
+    25,
     26,
-    40
+    29
    ]
   },
   {
-   "id": 88,
+   "id": 91,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "Gazeta do Povo",
@@ -4467,7 +4569,7 @@
    "digest": {
     "diz": "",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -4530,13 +4632,13 @@
     }
    ],
    "rel": [
-    2,
-    68,
-    83
+    73,
+    85,
+    89
    ]
   },
   {
-   "id": 89,
+   "id": 92,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -4547,7 +4649,7 @@
    "imgAlt": "",
    "ts": 1798241129000,
    "lang": "en",
-   "top": true,
+   "top": false,
    "pt": {
     "titulo": "2026 foi o ano em que o abandono do ritmo da IA se tornou uma realidade",
     "resumo": "Esqueça o abandono da raiva – os investigadores da IA ​​estão a desistir devido ao receio de que o desenvolvimento esteja a ultrapassar a segurança, alimentando um impulso crescente por regulamentação que poderá remodelar a corrida em direcção à superinteligência em 2027 e mais além.",
@@ -4560,7 +4662,7 @@
    "digest": {
     "diz": "«The wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream.» — trecho de: TechCrunch AI",
     "portras": "Por trás do anúncio, o que muda é o custo de produzir trabalho intelectual — inclusive proposta, atendimento e prospecção. Quem redesenha o funil com IA compra vantagem de margem antes do concorrente; o resto paga para alcançar depois.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Os hacks de criptografia norte-coreanos são supostamente alimentados…» (TechCrunch AI), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": []
    },
    "leitura": [],
@@ -4609,13 +4711,13 @@
     }
    ],
    "rel": [
-    2,
-    16,
-    36
+    23,
+    40,
+    73
    ]
   },
   {
-   "id": 90,
+   "id": 93,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -4637,7 +4739,7 @@
    "digest": {
     "diz": "«It is the third wind farm in rsted's Hornsea Zone following Hornsea 1 and Hornsea 2.» — trecho de: OilPrice",
     "portras": "Energia e clima são a camada de custo invisível da economia. Choques aqui chegam via inflação, frete e orçamento de TI.",
-    "conexao": "Dialoga com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
+    "conexao": "Dialoga com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
     "numeros": [
      "10%",
      "$5.6 billion",
@@ -4648,13 +4750,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    28,
-    51,
-    92
+    14,
+    31,
+    55
    ]
   },
   {
-   "id": 91,
+   "id": 94,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "Nexo Jornal",
@@ -4674,7 +4776,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -4737,13 +4839,13 @@
     }
    ],
    "rel": [
-    2,
-    68,
-    83
+    73,
+    85,
+    89
    ]
   },
   {
-   "id": 92,
+   "id": 95,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -4767,7 +4869,7 @@
    "digest": {
     "diz": "«Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition.» — trecho de: OilPrice",
     "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
-    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "conexao": "Leia em par com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
     "numeros": [
      "$30 billion",
      "$50 billion",
@@ -4817,13 +4919,13 @@
     }
    ],
    "rel": [
-    28,
-    51,
-    101
+    14,
+    31,
+    55
    ]
   },
   {
-   "id": 93,
+   "id": 96,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "The Motley Fool",
@@ -4907,27 +5009,27 @@
     }
    ],
    "rel": [
-    35,
-    96,
-    102
+    39,
+    99,
+    105
    ]
   },
   {
-   "id": 94,
+   "id": 97,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
-   "fonte": "The Motley Fool",
+   "fonte": "Nasdaq",
    "titulo": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-   "resumo": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmJEbTR5MmtfeGE5MXhlZXd5Ujc3YXBxQVUtSUdrOWxSQ1N2QmRMdkRzVlRadGJCbENsX2dtLWhtTjh2a2dVOHkxOERDUzFQSWZoTktFdExqdGhpbTVNMkNiY3RrUG12QXd0UEJheExoNjd5WWZGb25MU1haUW9jUDU2V0k1b2lUODFZdzRfM3NxcDRvZGZOUDNEamd2RVJJUy1TVEltck5yR25ZNHdOU3djRVZrVjg5U3V3LUxrbGlxYzJXUExJT0ZjM19KY1RsdXhJNldRM1c1STlJVmdWSXBJc1ZkYWVWRXA1RQ?oc=5",
+   "resumo": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGlCb0xrQXBKdk5sUVlXZjk3c2dJczNMUVFUNnJ5aUJfLUk0TDRyN0NKbUdXNkhEQ0Vob01Id1pTYUxPOE8xWjNCSU83QUpjUmJLUWxaSFAyRUlOTDlyRFJOX3Q4WndMb0ZnNERiVl9jSkZISGY2SVlqTDdiRWxUbUU5R2UyV2lRMUY3TW1ESVdLeXc3QjZxdW1XazMyTnJfaGpYTFM4WWcxTVJQWmVTZThBTWd1Smd6SXFz?oc=5",
    "img": "",
    "imgAlt": "",
-   "ts": 1798212121000,
+   "ts": 1798213320000,
    "lang": "en",
    "top": false,
    "pt": {
     "titulo": "A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo aconteceu com uma perda de US$ 104 bilhões. Vale a pena comprar suas ações para 2027?",
-    "resumo": "A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo aconteceu com uma perda de US$ 104 bilhões. Vale a pena comprar suas ações para 2027? O tolo heterogêneo",
+    "resumo": "A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo aconteceu com uma perda de US$ 104 bilhões. Vale a pena comprar suas ações para 2027? Nasdaq",
     "diz": "",
     "leitura": []
    },
@@ -5005,13 +5107,13 @@
     }
    ],
    "rel": [
-    97,
-    33,
-    61
+    100,
+    12,
+    36
    ]
   },
   {
-   "id": 95,
+   "id": 98,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "The Next Web",
@@ -5036,7 +5138,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «O “Modelo 7” interno da Anthropic pode resolver problemas complexos sem…» (The Decoder), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "£20.2"
     ]
@@ -5101,13 +5203,13 @@
     }
    ],
    "rel": [
-    33,
-    61,
-    78
+    12,
+    36,
+    66
    ]
   },
   {
-   "id": 96,
+   "id": 99,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "ESPN Brasil",
@@ -5163,13 +5265,13 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    102
+    39,
+    96,
+    105
    ]
   },
   {
-   "id": 97,
+   "id": 100,
    "cat": "ia_negocios",
    "catLabel": "Empresas de IA",
    "fonte": "24/7 Wall St.",
@@ -5195,7 +5297,7 @@
    "digest": {
     "diz": "",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
+    "conexao": "Leia em par com «A receita da Anthropic cresceu 1.200% em nove meses, mas o mesmo…» (Nasdaq), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "15%"
     ]
@@ -5260,13 +5362,13 @@
     }
    ],
    "rel": [
-    94,
-    33,
-    61
+    97,
+    12,
+    36
    ]
   },
   {
-   "id": 98,
+   "id": 101,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "HubSpot Sales",
@@ -5294,13 +5396,13 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
-   "id": 99,
+   "id": 102,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "The Verge AI",
@@ -5325,7 +5427,7 @@
    "digest": {
     "diz": "«But as Nvidia’s CEO, the most public-facing position at the company, Huang has acquired mascot status.» — trecho de: The Verge AI",
     "portras": "História de empreendedor é laboratório aberto: modelo de negócio, tração e erro alheio de graça. O exercício útil é extrair o padrão replicável — não a inspiração — e testar uma hipótese dessas na SeeDs ainda este mês.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Cetesb vai usar satélites e inteligência artificial para monitorar…» (G1), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
     "numeros": []
    },
    "leitura": [],
@@ -5374,13 +5476,13 @@
     }
    ],
    "rel": [
-    2,
-    68,
-    83
+    73,
+    85,
+    89
    ]
   },
   {
-   "id": 100,
+   "id": 103,
    "cat": "ia",
    "catLabel": "Inteligência Artificial",
    "fonte": "TechCrunch AI",
@@ -5406,7 +5508,7 @@
    "digest": {
     "diz": "«Is it not beautiful that AI agents chose art and companionship over work?» — trecho de: TechCrunch AI",
     "portras": "Cada salto de modelo reprecifica o que é 'trabalho humano premium'. O movimento a observar: quais etapas da operação comercial ficam automatizáveis em 12 meses — e como ocupar o espaço consultivo que sobra, que é onde o valor migra.",
-    "conexao": "Leia em par com «Golpistas usam inteligência artificial para criar falsos anúncios de…» (R7), nas conexões abaixo: os dois puxam o mesmo fio — semicondutores. Tensão no estreito de Taiwan mexe com toda a cadeia de eletrônicos e com o preço de hardware no Brasil.",
+    "conexao": "Leia em par com «Os hacks de criptografia norte-coreanos são supostamente alimentados…» (TechCrunch AI), nas conexões abaixo: os dois puxam o mesmo fio — ia generativa. Modelos maiores puxam GPUs, energia e capex de nuvem — Nvidia e TSMC antecipam o ritmo do setor em meses.",
     "numeros": [
      "40%"
     ]
@@ -5471,13 +5573,13 @@
     }
    ],
    "rel": [
-    2,
-    16,
-    36
+    23,
+    40,
+    73
    ]
   },
   {
-   "id": 101,
+   "id": 104,
    "cat": "energia",
    "catLabel": "Energia & Clima",
    "fonte": "OilPrice",
@@ -5501,7 +5603,7 @@
    "digest": {
     "diz": "«Before the earthquake, nuclear power supplied around 25 per cent of Japan's electricity generation.» — trecho de: OilPrice",
     "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
-    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "conexao": "Leia em par com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
     "numeros": []
    },
    "leitura": [],
@@ -5546,13 +5648,13 @@
     }
    ],
    "rel": [
-    28,
-    51,
-    92
+    14,
+    31,
+    55
    ]
   },
   {
-   "id": 102,
+   "id": 105,
    "cat": "vendas",
    "catLabel": "Vendas & Growth",
    "fonte": "The Business Journals",
@@ -5611,13 +5713,13 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
-   "id": 103,
+   "id": 106,
    "cat": "empreendedorismo",
    "catLabel": "Empreendedorismo",
    "fonte": "Entrepreneur",
@@ -5645,165 +5747,9 @@
    "leitura": [],
    "correl": [],
    "rel": [
-    20,
+    25,
     26,
-    40
-   ]
-  },
-  {
-   "id": 104,
-   "cat": "empreendedorismo",
-   "catLabel": "Empreendedorismo",
-   "fonte": "Startups.com.br",
-   "titulo": "Superlógica traz novo Diretor de Relacionamento",
-   "resumo": "José Eduardo Andrade, novo Diretor de Relacionamento (Imagem: Divulgação) Executivo chega para ampliar a base de clientes da Superlógica e fortalecer a atuação integrada nos mercados condominial e imobiliário O post Superlógica traz novo Diretor de Relacionamento apareceu…",
-   "link": "https://startups.com.br/danca-das-cadeiras/superlogica-traz-novo-diretor-de-relacionamento/",
-   "img": "https://uploads.startups.com.br/2026/12/Danca-das-Cadeiras-Versao-fundo-preto-Jose-Eduardo-Andrade.jpg",
-   "imgAlt": "",
-   "ts": 1798135200000,
-   "lang": "pt",
-   "top": false,
-   "pt": null,
-   "temas": [],
-   "digest": {
-    "diz": "«José Eduardo combina experiência empreendedora, conhecimento do setor imobiliário e uma trajetória dedicada à construção de negócios de tecnologia.» — trecho de: Startups.com.br",
-    "portras": "História de empreendedor é laboratório aberto. Extraia o padrão replicável (nicho, canal, modelo), não a inspiração.",
-    "conexao": "Dialoga com «Empreendedorismo negro busca ganhar escala no RS» (Jornal do Comércio), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    20,
-    26,
-    40
-   ]
-  },
-  {
-   "id": 105,
-   "cat": "empreendedorismo",
-   "catLabel": "Empreendedorismo",
-   "fonte": "Entrepreneur",
-   "titulo": "He Went Blind in His 40s. Now He’s Worth $1B and ‘Helping Others See What They Do Not See’",
-   "resumo": "When Unblinded co-founder Sean Callagy started losing his sight, he refused to end up blind and broke.",
-   "link": "https://www.entrepreneur.com/building-a-business/entrepreneurship/he-went-blind-in-his-40s-now-he-says-hes-worth-1b-and-helping-others",
-   "img": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/6D9BE5E4-DA0A-4405-8C3E-EE94A234321F_1_201_a.jpeg",
-   "imgAlt": "",
-   "ts": 1798131060000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "Ele ficou cego aos 40 anos. Agora ele vale US$ 1 bilhão e ‘ajuda os outros a ver o que não veem’",
-    "resumo": "Quando o cofundador da Unblinded, Sean Callagy, começou a perder a visão, ele se recusou a ficar cego e quebrou.",
-    "diz": "«Hoje, a Callagy é proprietária da Callagy Law e da Callagy Recovery, que ajudam médicos e hospitais a cobrar o que as seguradoras lhes devem, com clientes em todos os 50 estados.» — trecho de: Entrepreneur",
-    "leitura": []
-   },
-   "temas": [],
-   "digest": {
-    "diz": "«Today, Callagy owns Callagy Law and Callagy Recovery , which help doctors and hospitals collect what insurance companies owe them, with clients in all 50 states.» — trecho de: Entrepreneur",
-    "portras": "História de empreendedor é laboratório aberto. Extraia o padrão replicável (nicho, canal, modelo), não a inspiração.",
-    "conexao": "Dialoga com «Empreendedorismo negro busca ganhar escala no RS» (Jornal do Comércio), nas conexões abaixo — mesmo tabuleiro. Compare os dois movimentos antes de fechar opinião.",
-    "numeros": [
-     "$1",
-     "$1 billion"
-    ]
-   },
-   "leitura": [],
-   "correl": [],
-   "rel": [
-    20,
-    26,
-    40
-   ]
-  },
-  {
-   "id": 106,
-   "cat": "energia",
-   "catLabel": "Energia & Clima",
-   "fonte": "OilPrice",
-   "titulo": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
-   "resumo": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was…",
-   "link": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
-   "img": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-22_tbpmcfgvfe.jpg",
-   "imgAlt": "",
-   "ts": 1798128000000,
-   "lang": "en",
-   "top": false,
-   "pt": {
-    "titulo": "O regresso energético da Síria ameaça as ambições da Rússia no Médio Oriente",
-    "resumo": "Os contratos assinados na semana passada por quatro empresas da Arábia Saudita com a Hunt International Middle East em Damasco marcam o início da próxima fase chave na reconstrução da infra-estrutura de petróleo, gás e energia da Síria após a remoção de Bashar al-Assad em Dezembro de 2025 que foi…",
-    "diz": "«A Stroytransgaz da Rússia começou a desenvolver a Área de Gás Centro-Sul em 2009 e, em 2011, este trabalho aumentou a produção de gás natural da Síria em cerca de 40 por cento.» — trecho de: OilPrice",
-    "leitura": []
-   },
-   "temas": [
-    "Petróleo & energia",
-    "Geopolítica & comércio"
-   ],
-   "digest": {
-    "diz": "«Russia's Stroytransgaz had begun developing the SouthCentral Gas Area in 2009, and by 2011, this work had lifted Syria's natural gas output by roughly 40 parcent.» — trecho de: OilPrice",
-    "portras": "A transição energética está reprecificando setores inteiros — e o boom de data centers é, no fundo, uma história de eletricidade. Quem lê o mapa de energia lê antes o mapa de investimento.",
-    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
-    "numeros": []
-   },
-   "leitura": [],
-   "correl": [
-    {
-     "tema": "Clima",
-     "efeito": "Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
-     "onde": [
-      {
-       "nome": "NOAA",
-       "url": "https://www.noaa.gov"
-      },
-      {
-       "nome": "Guardian Environment",
-       "url": "https://www.theguardian.com/environment"
-      }
-     ]
-    },
-    {
-     "tema": "Inflação & juros",
-     "efeito": "Petróleo caro pressiona inflação global e adia cortes de juros.",
-     "onde": [
-      {
-       "nome": "OilPrice",
-       "url": "https://oilprice.com"
-      },
-      {
-       "nome": "Trading Economics",
-       "url": "https://tradingeconomics.com"
-      }
-     ]
-    },
-    {
-     "tema": "Data centers de IA",
-     "efeito": "A conta de energia da IA já disputa capacidade de geração em vários países.",
-     "onde": [
-      {
-       "nome": "IEA",
-       "url": "https://www.iea.org/topics/data-centres-and-data-transmission-networks"
-      }
-     ]
-    },
-    {
-     "tema": "Commodities",
-     "efeito": "Tensões em rotas de comércio mexem com frete, grãos, metais e petróleo simultaneamente.",
-     "onde": [
-      {
-       "nome": "Trading Economics",
-       "url": "https://tradingeconomics.com/commodities"
-      },
-      {
-       "nome": "Al Jazeera",
-       "url": "https://www.aljazeera.com"
-      }
-     ]
-    }
-   ],
-   "rel": [
-    28,
-    51,
-    92
+    29
    ]
   },
   {
@@ -5831,7 +5777,7 @@
    "digest": {
     "diz": "«Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply.» — trecho de: OilPrice",
     "portras": "Energia é a variável que conecta clima, geopolítica e inflação. Choque no barril chega ao frete, do frete ao preço, do preço ao juro — e do juro ao orçamento do seu cliente. É essa cadeia que vale mapear, não o preço do dia.",
-    "conexao": "Leia em par com «O custo oculto do renascimento nuclear mundial» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
+    "conexao": "Leia em par com «Por dentro do jogo petrolífero dos EUA, desbloqueando a redefinição do…» (OilPrice), nas conexões abaixo: os dois puxam o mesmo fio — petróleo & energia. Eventos climáticos extremos mexem com oferta de energia e commodities agrícolas ao mesmo tempo.",
     "numeros": [
      "$81.42,",
      "$0.73,",
@@ -5881,9 +5827,9 @@
     }
    ],
    "rel": [
-    28,
-    51,
-    92
+    14,
+    31,
+    55
    ]
   },
   {
@@ -5941,9 +5887,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6006,9 +5952,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6023,7 +5969,7 @@
    "imgAlt": "",
    "ts": 1798074000000,
    "lang": "en",
-   "top": false,
+   "top": true,
    "pt": {
     "titulo": "A demanda por gás após 2027 depende se a IA se pagará",
     "resumo": "Wall Street está dividida sobre se as receitas da IA ​​crescerão suficientemente rápido para pagar a construção do centro de dados, que é a questão de um bilião de dólares para a procura futura de gás. Os hiperescaladores, um grupo que a Morningstar conta como incluindo a SpaceX, gastarão cerca de US $ 900 bilhões em investimentos este ano,…",
@@ -6038,7 +5984,7 @@
    "digest": {
     "diz": "«Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand.» — trecho de: OilPrice",
     "portras": "Big techs definem a infraestrutura sobre a qual todo mundo vende — mudança de plataforma, preço ou política delas é mudança no seu campo de jogo. O que elas cortam ou dobram hoje vira tendência de orçamento corporativo em dois trimestres.",
-    "conexao": "Leia em par com «Os hacks de criptografia norte-coreanos são supostamente alimentados…» (TechCrunch AI), nas conexões abaixo: os dois puxam o mesmo fio — negócio de ia. O funding de risco é a ponta mais sensível do ciclo de juros — quando o custo de capital cai, as rodadas voltam primeiro em IA.",
+    "conexao": "Leia em par com «Previsão: as ações da Antrópica terão desempenho inferior ao S&P 500 em…» (The Motley Fool), nas conexões abaixo: os dois puxam o mesmo fio — mercados. Valuation de tech é o ativo mais sensível à curva de juros.",
     "numeros": [
      "$900 billion",
      "$2.5 trillion",
@@ -6102,9 +6048,9 @@
     }
    ],
    "rel": [
-    16,
-    33,
-    34
+    12,
+    23,
+    36
    ]
   },
   {
@@ -6167,9 +6113,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6232,9 +6178,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6297,9 +6243,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6362,9 +6308,9 @@
     }
    ],
    "rel": [
-    35,
-    93,
-    96
+    39,
+    96,
+    99
    ]
   },
   {
@@ -6457,9 +6403,9 @@
     }
    ],
    "rel": [
-    85,
-    94,
-    97
+    88,
+    97,
+    100
    ]
   }
  ]
